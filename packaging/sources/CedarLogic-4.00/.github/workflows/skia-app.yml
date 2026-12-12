@@ -1,0 +1,8 @@
+name: Desktop renderer integration
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  desktop:
+    uses: ./.github/workflows/qt.yml

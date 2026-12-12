@@ -1,0 +1,482 @@
+(cedarlogic
+  (version 3)
+  (generator "CedarLogic 4.00 character ROM example")
+  (page 0
+    (gate "GM_CHARACTER_ROM"
+      (uuid "710000")
+      (at -12 0)
+      (angle 0))
+    (gate "BW_8X1_BUS_END"
+      (uuid "710001")
+      (at -25 0)
+      (angle 0))
+    (gate "BX_16X1_BUS_END"
+      (uuid "710002")
+      (at 3 1)
+      (angle 0))
+    (gate "GL_SEGMENT_DISPLAY_16"
+      (uuid "710003")
+      (at 17 0)
+      (angle 0))
+    (gate "AA_TOGGLE"
+      (uuid "710010")
+      (at -36 10.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_TOGGLE"
+      (uuid "710011")
+      (at -36 7.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_TOGGLE"
+      (uuid "710012")
+      (at -36 4.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_TOGGLE"
+      (uuid "710013")
+      (at -36 1.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_TOGGLE"
+      (uuid "710014")
+      (at -36 -1.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_TOGGLE"
+      (uuid "710015")
+      (at -36 -4.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_TOGGLE"
+      (uuid "710016")
+      (at -36 -7.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_TOGGLE"
+      (uuid "710017")
+      (at -36 -10.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "710100")
+      (at -12 16)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Character ROM / custom 16-segment glyphs")
+      (gparam "TEXT_HEIGHT" "1.1"))
+    (gate "AA_LABEL"
+      (uuid "710101")
+      (at -12 13)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Code 65 (A) - right-click the ROM to edit glyphs")
+      (gparam "TEXT_HEIGHT" "0.65"))
+    (gate "AA_LABEL"
+      (uuid "710110")
+      (at -40 10.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "1")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "710111")
+      (at -40 7.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "2")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "710112")
+      (at -40 4.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "4")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "710113")
+      (at -40 1.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "8")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "710114")
+      (at -40 -1.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "16")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "710115")
+      (at -40 -4.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "32")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "710116")
+      (at -40 -7.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "64")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "710117")
+      (at -40 -10.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "128")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (wire
+      (ids "100097")
+      (seg "100098" v
+        (pts -30.5 -3.5 -30.5 10.5)
+        (cross -3.5 "100099")
+        (cross 10.5 "100100"))
+      (seg "100099" h
+        (pts -30.5 -3.5 -27 -3.5)
+        (connect "710001" "IN_0")
+        (cross -30.5 "100098"))
+      (seg "100100" h
+        (pts -34 10.5 -30.5 10.5)
+        (connect "710010" "OUT_0")
+        (cross -30.5 "100098")))
+    (wire
+      (ids "100101")
+      (seg "100102" v
+        (pts -30.5 -2.5 -30.5 7.5)
+        (cross -2.5 "100103")
+        (cross 7.5 "100104"))
+      (seg "100103" h
+        (pts -30.5 -2.5 -27 -2.5)
+        (connect "710001" "IN_1")
+        (cross -30.5 "100102"))
+      (seg "100104" h
+        (pts -34 7.5 -30.5 7.5)
+        (connect "710011" "OUT_0")
+        (cross -30.5 "100102")))
+    (wire
+      (ids "100105")
+      (seg "100106" v
+        (pts -30.5 -1.5 -30.5 4.5)
+        (cross -1.5 "100107")
+        (cross 4.5 "100108"))
+      (seg "100107" h
+        (pts -30.5 -1.5 -27 -1.5)
+        (connect "710001" "IN_2")
+        (cross -30.5 "100106"))
+      (seg "100108" h
+        (pts -34 4.5 -30.5 4.5)
+        (connect "710012" "OUT_0")
+        (cross -30.5 "100106")))
+    (wire
+      (ids "100109")
+      (seg "100110" v
+        (pts -30.5 -0.5 -30.5 1.5)
+        (cross -0.5 "100111")
+        (cross 1.5 "100112"))
+      (seg "100111" h
+        (pts -30.5 -0.5 -27 -0.5)
+        (connect "710001" "IN_3")
+        (cross -30.5 "100110"))
+      (seg "100112" h
+        (pts -34 1.5 -30.5 1.5)
+        (connect "710013" "OUT_0")
+        (cross -30.5 "100110")))
+    (wire
+      (ids "100113")
+      (seg "100114" v
+        (pts -30.5 -1.5 -30.5 0.5)
+        (cross -1.5 "100116")
+        (cross 0.5 "100115"))
+      (seg "100115" h
+        (pts -30.5 0.5 -27 0.5)
+        (connect "710001" "IN_4")
+        (cross -30.5 "100114"))
+      (seg "100116" h
+        (pts -34 -1.5 -30.5 -1.5)
+        (connect "710014" "OUT_0")
+        (cross -30.5 "100114")))
+    (wire
+      (ids "100117")
+      (seg "100118" v
+        (pts -30.5 -4.5 -30.5 1.5)
+        (cross -4.5 "100120")
+        (cross 1.5 "100119"))
+      (seg "100119" h
+        (pts -30.5 1.5 -27 1.5)
+        (connect "710001" "IN_5")
+        (cross -30.5 "100118"))
+      (seg "100120" h
+        (pts -34 -4.5 -30.5 -4.5)
+        (connect "710015" "OUT_0")
+        (cross -30.5 "100118")))
+    (wire
+      (ids "100121")
+      (seg "100122" v
+        (pts -30.5 -7.5 -30.5 2.5)
+        (cross -7.5 "100124")
+        (cross 2.5 "100123"))
+      (seg "100123" h
+        (pts -30.5 2.5 -27 2.5)
+        (connect "710001" "IN_6")
+        (cross -30.5 "100122"))
+      (seg "100124" h
+        (pts -34 -7.5 -30.5 -7.5)
+        (connect "710016" "OUT_0")
+        (cross -30.5 "100122")))
+    (wire
+      (ids "100125")
+      (seg "100126" v
+        (pts -30.5 -10.5 -30.5 3.5)
+        (cross -10.5 "100128")
+        (cross 3.5 "100127"))
+      (seg "100127" h
+        (pts -30.5 3.5 -27 3.5)
+        (connect "710001" "IN_7")
+        (cross -30.5 "100126"))
+      (seg "100128" h
+        (pts -34 -10.5 -30.5 -10.5)
+        (connect "710017" "OUT_0")
+        (cross -30.5 "100126")))
+    (wire
+      (ids "100129" "100130" "100131" "100132" "100133" "100134" "100135" "100136")
+      (seg "100137" h
+        (pts -23 0 -17 0)
+        (connect "710000" "CHAR")
+        (connect "710001" "OUT")))
+    (wire
+      (ids "100138" "100139" "100140" "100141" "100142" "100143" "100144" "100145" "100146" "100147" "100148" "100149" "100150" "100151" "100152" "100153")
+      (seg "100154" h
+        (pts -7 1 5 1)
+        (connect "710002" "OUT")
+        (connect "710000" "SEG")))
+    (wire
+      (ids "100155")
+      (seg "100156" v
+        (pts 6.5 -6.5 6.5 4)
+        (cross -6.5 "100158")
+        (cross 4 "100157"))
+      (seg "100157" h
+        (pts 6.5 4 12 4)
+        (connect "710003" "IN_0")
+        (cross 6.5 "100156"))
+      (seg "100158" h
+        (pts 1 -6.5 6.5 -6.5)
+        (connect "710002" "Bus_in_0")
+        (cross 6.5 "100156")))
+    (wire
+      (ids "100159")
+      (seg "100160" v
+        (pts 6.5 -5.5 6.5 3)
+        (cross -5.5 "100162")
+        (cross 3 "100161"))
+      (seg "100161" h
+        (pts 6.5 3 12 3)
+        (connect "710003" "IN_1")
+        (cross 6.5 "100160"))
+      (seg "100162" h
+        (pts 1 -5.5 6.5 -5.5)
+        (connect "710002" "IN_1")
+        (cross 6.5 "100160")))
+    (wire
+      (ids "100163")
+      (seg "100164" v
+        (pts 6.5 -4.5 6.5 2)
+        (cross -4.5 "100166")
+        (cross 2 "100165"))
+      (seg "100165" h
+        (pts 6.5 2 12 2)
+        (connect "710003" "IN_2")
+        (cross 6.5 "100164"))
+      (seg "100166" h
+        (pts 1 -4.5 6.5 -4.5)
+        (connect "710002" "IN_2")
+        (cross 6.5 "100164")))
+    (wire
+      (ids "100167")
+      (seg "100168" v
+        (pts 6.5 -3.5 6.5 1)
+        (cross -3.5 "100170")
+        (cross 1 "100169"))
+      (seg "100169" h
+        (pts 6.5 1 12 1)
+        (connect "710003" "IN_3")
+        (cross 6.5 "100168"))
+      (seg "100170" h
+        (pts 1 -3.5 6.5 -3.5)
+        (connect "710002" "IN_3")
+        (cross 6.5 "100168")))
+    (wire
+      (ids "100171")
+      (seg "100172" v
+        (pts 6.5 -2.5 6.5 0)
+        (cross -2.5 "100174")
+        (cross 0 "100173"))
+      (seg "100173" h
+        (pts 6.5 0 12 0)
+        (connect "710003" "IN_4")
+        (cross 6.5 "100172"))
+      (seg "100174" h
+        (pts 1 -2.5 6.5 -2.5)
+        (connect "710002" "IN_4")
+        (cross 6.5 "100172")))
+    (wire
+      (ids "100175")
+      (seg "100176" v
+        (pts 6.5 -1.5 6.5 -1)
+        (cross -1.5 "100178")
+        (cross -1 "100177"))
+      (seg "100177" h
+        (pts 6.5 -1 12 -1)
+        (connect "710003" "IN_5")
+        (cross 6.5 "100176"))
+      (seg "100178" h
+        (pts 1 -1.5 6.5 -1.5)
+        (connect "710002" "IN_5")
+        (cross 6.5 "100176")))
+    (wire
+      (ids "100179")
+      (seg "100180" v
+        (pts 6.5 -2 6.5 -0.5)
+        (cross -2 "100181")
+        (cross -0.5 "100182"))
+      (seg "100181" h
+        (pts 6.5 -2 12 -2)
+        (connect "710003" "IN_6")
+        (cross 6.5 "100180"))
+      (seg "100182" h
+        (pts 1 -0.5 6.5 -0.5)
+        (connect "710002" "IN_6")
+        (cross 6.5 "100180")))
+    (wire
+      (ids "100183")
+      (seg "100184" v
+        (pts 6.5 -3 6.5 0.5)
+        (cross -3 "100185")
+        (cross 0.5 "100186"))
+      (seg "100185" h
+        (pts 6.5 -3 12 -3)
+        (connect "710003" "IN_7")
+        (cross 6.5 "100184"))
+      (seg "100186" h
+        (pts 1 0.5 6.5 0.5)
+        (connect "710002" "IN_7")
+        (cross 6.5 "100184")))
+    (wire
+      (ids "100187")
+      (seg "100188" v
+        (pts 6.5 -4 6.5 1.5)
+        (cross -4 "100189")
+        (cross 1.5 "100190"))
+      (seg "100189" h
+        (pts 6.5 -4 12 -4)
+        (connect "710003" "IN_8")
+        (cross 6.5 "100188"))
+      (seg "100190" h
+        (pts 1 1.5 6.5 1.5)
+        (connect "710002" "IN_8")
+        (cross 6.5 "100188")))
+    (wire
+      (ids "100191")
+      (seg "100192" v
+        (pts 11.5 2.5 11.5 4)
+        (cross 2.5 "100194")
+        (cross 4 "100193"))
+      (seg "100193" h
+        (pts 11.5 4 22 4)
+        (connect "710003" "IN_9")
+        (cross 11.5 "100192"))
+      (seg "100194" h
+        (pts 1 2.5 11.5 2.5)
+        (connect "710002" "IN_9")
+        (cross 11.5 "100192")))
+    (wire
+      (ids "100195")
+      (seg "100196" v
+        (pts 11.5 3 11.5 3.5)
+        (cross 3 "100197")
+        (cross 3.5 "100198"))
+      (seg "100197" h
+        (pts 11.5 3 22 3)
+        (connect "710003" "IN_10")
+        (cross 11.5 "100196"))
+      (seg "100198" h
+        (pts 1 3.5 11.5 3.5)
+        (connect "710002" "IN_10")
+        (cross 11.5 "100196")))
+    (wire
+      (ids "100199")
+      (seg "100200" v
+        (pts 11.5 2 11.5 4.5)
+        (cross 2 "100201")
+        (cross 4.5 "100202"))
+      (seg "100201" h
+        (pts 11.5 2 22 2)
+        (connect "710003" "IN_11")
+        (cross 11.5 "100200"))
+      (seg "100202" h
+        (pts 1 4.5 11.5 4.5)
+        (connect "710002" "IN_11")
+        (cross 11.5 "100200")))
+    (wire
+      (ids "100203")
+      (seg "100204" v
+        (pts 11.5 1 11.5 5.5)
+        (cross 1 "100205")
+        (cross 5.5 "100206"))
+      (seg "100205" h
+        (pts 11.5 1 22 1)
+        (connect "710003" "IN_12")
+        (cross 11.5 "100204"))
+      (seg "100206" h
+        (pts 1 5.5 11.5 5.5)
+        (connect "710002" "IN_12")
+        (cross 11.5 "100204")))
+    (wire
+      (ids "100207")
+      (seg "100208" v
+        (pts 11.5 0 11.5 6.5)
+        (cross 0 "100209")
+        (cross 6.5 "100210"))
+      (seg "100209" h
+        (pts 11.5 0 22 0)
+        (connect "710003" "IN_13")
+        (cross 11.5 "100208"))
+      (seg "100210" h
+        (pts 1 6.5 11.5 6.5)
+        (connect "710002" "IN_13")
+        (cross 11.5 "100208")))
+    (wire
+      (ids "100211")
+      (seg "100212" v
+        (pts 11.5 -1 11.5 7.5)
+        (cross -1 "100213")
+        (cross 7.5 "100214"))
+      (seg "100213" h
+        (pts 11.5 -1 22 -1)
+        (connect "710003" "IN_14")
+        (cross 11.5 "100212"))
+      (seg "100214" h
+        (pts 1 7.5 11.5 7.5)
+        (connect "710002" "IN_14")
+        (cross 11.5 "100212")))
+    (wire
+      (ids "100215")
+      (seg "100216" v
+        (pts 11.5 -2 11.5 8.5)
+        (cross -2 "100217")
+        (cross 8.5 "100218"))
+      (seg "100217" h
+        (pts 11.5 -2 22 -2)
+        (connect "710003" "IN_15")
+        (cross 11.5 "100216"))
+      (seg "100218" h
+        (pts 1 8.5 11.5 8.5)
+        (connect "710002" "IN_15")
+        (cross 11.5 "100216")))
+    (wire
+      (ids "100219")
+      (seg "100220" v
+        (pts 7.5 -3 7.5 -1)
+        (cross -3 "100221")
+        (cross -1 "100222"))
+      (seg "100221" h
+        (pts 7.5 -3 22 -3)
+        (connect "710003" "IN_16")
+        (cross 7.5 "100220"))
+      (seg "100222" h
+        (pts -7 -1 7.5 -1)
+        (connect "710000" "DP")
+        (cross 7.5 "100220")))))

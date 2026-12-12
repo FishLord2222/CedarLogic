@@ -1,0 +1,198 @@
+name: Skia (build + cache)
+
+# Workstream G, phase G0 -- the go/no-go for the Skia rendering engine.
+# Builds Skia once per platform with CedarLogic's exact feature set (GL + SVG +
+# PDF, static /MT on Windows) and caches the result so app builds restore it in
+# seconds instead of the ~20-40 min first build. This is deliberately NOT run on
+# every push: it triggers manually, or when the pinned milestone or the GN args
+# change.
+
+on:
+  workflow_dispatch:
+  # Callable so consumers (release.yml) can depend on the dist directly instead
+  # of fishing the artifact out of some earlier run: the dist is then produced in
+  # the same run and can't be missing or expired. The build itself is skipped on
+  # a cache hit -- only the dist upload always runs.
+  workflow_call:
+  push:
+    paths:
+      - '.github/workflows/skia.yml'
+      - 'cmake/skia-args/**'
+
+permissions:
+  contents: read
+
+env:
+  # Pinned milestone. aseprite/skia ships a known-good static /MT Windows recipe
+  # with vendored deps; a fine bootstrap while our own pin stands up.
+  SKIA_REPO: https://github.com/aseprite/skia.git
+  SKIA_REF: aseprite-m124
+
+jobs:
+  build:
+    name: Skia (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    strategy:
+      # Each platform is an independent go/no-go signal -- one failing must not
+      # cancel the others (Windows /MT is the risky one; Linux is the easy
+      # validator; macOS the least certain).
+      fail-fast: false
+      matrix:
+        include:
+          - { name: linux,   os: ubuntu-22.04, args: linux }
+          - { name: windows-qt, os: windows-2022, args: windows-qt }
+          - { name: macos,   os: macos-14,     args: macos }
+    steps:
+      - name: Checkout CedarLogic (GN args only)
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: cmake/skia-args
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      # Compose the effective GN args (common + per-OS) into one file. Its hash
+      # is the cache key, so any arg edit forces a rebuild.
+      - name: Compose GN args
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/skia-args"
+          cat cmake/skia-args/common.gn "cmake/skia-args/${{ matrix.args }}.gn" \
+            > "$RUNNER_TEMP/skia-args/effective.gn"
+          echo "----- base GN args (${{ matrix.name }}) -----"
+          cat "$RUNNER_TEMP/skia-args/effective.gn"
+
+      - name: Restore Skia dist cache
+        id: cache
+        uses: actions/cache@v6
+        with:
+          path: skia-dist
+          key: skia-${{ matrix.name }}-${{ env.SKIA_REF }}-h3-${{ hashFiles('cmake/skia-args/common.gn', format('cmake/skia-args/{0}.gn', matrix.args)) }}
+
+      - name: Clone Skia
+        if: steps.cache.outputs.cache-hit != 'true'
+        shell: bash
+        run: |
+          git clone --depth 1 --branch "$SKIA_REF" "$SKIA_REPO" skia
+
+      - name: Sync deps + fetch build tools
+        if: steps.cache.outputs.cache-hit != 'true'
+        working-directory: skia
+        shell: bash
+        run: |
+          python3 tools/git-sync-deps
+          python3 bin/fetch-ninja
+
+      - name: Patch SkOpts for clang-cl intrin.h (Windows)
+        if: startsWith(matrix.name, 'windows') && steps.cache.outputs.cache-hit != 'true'
+        working-directory: skia
+        shell: bash
+        # LLVM #95133: clang-cl's <intrin.h> declares _xend() always_inline; when
+        # the SkOpts opts code pulls it under the target() pragma it becomes
+        # multiversioned + always_inline -- a hard error in clang >= 19. Pre-include
+        # <intrin.h> before the pragma (as the file already does for <immintrin.h>)
+        # so its guard is populated without a target attribute.
+        run: |
+          f=src/opts/SkOpts_SetTarget.h
+          grep -q '#include <intrin.h>' "$f" || \
+            sed -i 's|#include <immintrin.h>|#include <immintrin.h>\n        #include <intrin.h>|' "$f"
+          sed -n '60,66p' "$f"
+
+      - name: Patch freetype to use its bundled zlib (Windows)
+        if: startsWith(matrix.name, 'windows') && steps.cache.outputs.cache-hit != 'true'
+        working-directory: skia
+        shell: bash
+        # freetype2's BUILD.gn forces FT_CONFIG_OPTION_SYSTEM_ZLIB, making its gzip
+        # code reference unprefixed inflate/inflateEnd from an external zlib. Skia's
+        # zlib exports Cr_z_-prefixed symbols, so those references never resolve
+        # (LNK2019). Dropping the define lets freetype use its own bundled, renamed
+        # zlib -- self-contained, no external inflate. (Windows-only; other
+        # platforms link fine as-is.)
+        run: |
+          f=third_party/freetype2/BUILD.gn
+          sed -i '/FT_CONFIG_OPTION_SYSTEM_ZLIB/d' "$f"
+          echo "remaining SYSTEM_ZLIB refs (expect none):" && grep -c FT_CONFIG_OPTION_SYSTEM_ZLIB "$f" || true
+
+      - name: Linux GL dev headers
+        if: matrix.name == 'linux' && steps.cache.outputs.cache-hit != 'true'
+        run: sudo apt-get update && sudo apt-get install -y libgl1-mesa-dev libglu1-mesa-dev
+
+      - name: Pin LLVM (Windows)
+        if: startsWith(matrix.name, 'windows') && steps.cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        # Narrow compatibility window: the runner's default LLVM 20 is too new for
+        # aseprite-m124 (its SkOpts function-multiversioning trips a clang-20 error
+        # in clang's own intrinsics headers), while the runner's MSVC STL rejects
+        # anything older than Clang 19 (STL1000). Clang 19 satisfies both.
+        run: choco install llvm --version=19.1.7 -y --force --allow-downgrade
+
+      - name: gn gen
+        if: steps.cache.outputs.cache-hit != 'true'
+        working-directory: skia
+        shell: bash
+        run: |
+          GN=./bin/gn; [ -f "$GN" ] || GN=./bin/gn.exe
+          if [[ "${{ matrix.name }}" == windows* ]]; then
+            # clang_win_version auto-detect (gn/highest_version_dir.py) wants an
+            # X.Y.Z resource dir, but LLVM ships lib/clang/<major>; pass it
+            # explicitly to skip the script (BUILDCONFIG.gn guards on it).
+            ver="$(ls 'C:/Program Files/LLVM/lib/clang' | sort -V | tail -n1)"
+            echo "clang_win_version = \"$ver\"" >> "$RUNNER_TEMP/skia-args/effective.gn"
+            echo "----- effective GN args (windows) -----"
+            cat "$RUNNER_TEMP/skia-args/effective.gn"
+          fi
+          ARGS="$(cat "$RUNNER_TEMP/skia-args/effective.gn")"
+          "$GN" gen out/Release --args="$ARGS"
+
+      - name: Build (skia core)
+        if: steps.cache.outputs.cache-hit != 'true'
+        working-directory: skia
+        shell: bash
+        # Core Skia only -- canvas, paths, SkFont, the Ganesh GPU backend, ports
+        # font managers, effects, and (when enabled) PDF. NOT the modules group:
+        # it drags in skresources, which unconditionally pulls the image codecs
+        # (libjpeg/png/webp) that are unnecessary for the renderer dist and
+        # aren't honored by skia_use_libjpeg_turbo=false. The SVG-writer module is
+        # added back for export (Workstream G4), which will handle its own deps.
+        run: |
+          NINJA=third_party/ninja/ninja
+          [ -f "$NINJA" ] || NINJA=third_party/ninja/ninja.exe
+          "$NINJA" -C out/Release skia
+
+      # Assemble a compact, self-describing dist: headers + static libs + the
+      # exact args used. This is what the cache stores and what USE_SYSTEM_SKIA=
+      # OFF consumers point SKIA_ROOT at.
+      - name: Assemble dist
+        if: steps.cache.outputs.cache-hit != 'true'
+        shell: bash
+        run: |
+          set -e
+          mkdir -p skia-dist/lib
+          cp "$RUNNER_TEMP/skia-args/effective.gn" skia-dist/args.gn
+          echo "$SKIA_REF" > skia-dist/SKIA_REF.txt
+          # Public headers, preserving Skia's checkout-relative layout: its public
+          # headers include each other root-relative -- both include/... and
+          # modules/... (e.g. SkColorSpace.h -> modules/skcms/skcms.h) -- so a
+          # consumer puts SKIA_ROOT on the include path. cp --parents is not
+          # portable to macOS, so copy module headers with a mkdir+cp loop.
+          cp -R skia/include skia-dist/include
+          ( cd skia && find modules \( -name '*.h' -o -name '*.inc' \) | while IFS= read -r f; do
+              mkdir -p "../skia-dist/$(dirname "$f")"
+              cp "$f" "../skia-dist/$f"
+            done )
+          # Static libraries (*.a on POSIX, *.lib on Windows).
+          find skia/out/Release -maxdepth 1 \( -name '*.a' -o -name '*.lib' \) \
+            -exec cp {} skia-dist/lib/ \;
+          echo "----- skcms header present -----" && ls skia-dist/modules/skcms/skcms.h
+          echo "----- dist libs -----" && ls -la skia-dist/lib
+
+      - name: Upload Skia dist
+        uses: actions/upload-artifact@v7
+        with:
+          name: skia-${{ matrix.name }}
+          path: skia-dist
+          retention-days: 14
+          if-no-files-found: error

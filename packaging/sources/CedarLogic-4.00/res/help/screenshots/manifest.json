@@ -1,0 +1,722 @@
+[
+  {
+    "page": "Adding_Gates_To_A_Circuit.htm",
+    "image": "screenshots/image2.png",
+    "caption": "The current CedarLogic workspace.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Adding_Gates_To_A_Circuit.htm",
+    "image": "screenshots/image4.png",
+    "caption": "Search locates the three-input XOR gate across libraries.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Adding_Gates_To_A_Circuit.htm",
+    "image": "screenshots/image6.png",
+    "caption": "The placement preview follows the pointer onto the canvas.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Adding_Gates_To_A_Circuit.htm",
+    "image": "screenshots/image7.png",
+    "caption": "A placed three-input XOR gate.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Adding_Gates_To_A_Circuit.htm",
+    "image": "screenshots/image8.png",
+    "caption": "Input and Output contains switches, clocks, and LEDs.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Adding_Gates_To_A_Circuit.htm",
+    "image": "screenshots/Picture1.png",
+    "caption": "The initial layout, before naming links and connecting wires.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "TO_FROM_Gates.htm",
+    "image": "screenshots/Picture2.png",
+    "caption": "To and From symbols.",
+    "pixels": [
+      691,
+      273
+    ]
+  },
+  {
+    "page": "TO_FROM_Gates.htm",
+    "image": "screenshots/Picture3.png",
+    "caption": "Edit a named link in the current properties dialog.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "TO_FROM_Gates.htm",
+    "image": "screenshots/Picture4.png",
+    "caption": "Named input links ready for wiring.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Connecting_Gates.htm",
+    "image": "screenshots/Picture5.png",
+    "caption": "Start at the switch output pin.",
+    "pixels": [
+      429,
+      185
+    ]
+  },
+  {
+    "page": "Connecting_Gates.htm",
+    "image": "screenshots/Picture6.png",
+    "caption": "A wire preview follows the pointer.",
+    "pixels": [
+      429,
+      185
+    ]
+  },
+  {
+    "page": "Connecting_Gates.htm",
+    "image": "screenshots/Picture7.png",
+    "caption": "The target pin is ready to connect.",
+    "pixels": [
+      429,
+      185
+    ]
+  },
+  {
+    "page": "Connecting_Gates.htm",
+    "image": "screenshots/Picture8.png",
+    "caption": "The completed connection.",
+    "pixels": [
+      429,
+      185
+    ]
+  },
+  {
+    "page": "Connecting_Gates.htm",
+    "image": "screenshots/Picture9.png",
+    "caption": "The first module connected. Black indicates low; red indicates high. Green is non-driven and blue is unknown.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Disconnecting_Gates.htm",
+    "image": "screenshots/Picture10.png",
+    "caption": "A connected switch output.",
+    "pixels": [
+      429,
+      185
+    ]
+  },
+  {
+    "page": "Disconnecting_Gates.htm",
+    "image": "screenshots/Picture11.png",
+    "caption": "The switch and named link after disconnection.",
+    "pixels": [
+      429,
+      185
+    ]
+  },
+  {
+    "page": "Selecting_Gates_Wires.htm",
+    "image": "screenshots/Picture12.png",
+    "caption": "A selected XOR gate.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Selecting_Gates_Wires.htm",
+    "image": "screenshots/Picture13.png",
+    "caption": "A selection rectangle around the logic section.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Selecting_Gates_Wires.htm",
+    "image": "screenshots/Picture14.png",
+    "caption": "The group after releasing the selection rectangle.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Manipulating_Selections_Of_Gates_Wires.htm",
+    "image": "screenshots/Picture15.png",
+    "caption": "The XOR section selected.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Manipulating_Selections_Of_Gates_Wires.htm",
+    "image": "screenshots/Picture16.png",
+    "caption": "The selected gates removed. Undo restores them.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Manipulating_Selections_Of_Gates_Wires.htm",
+    "image": "screenshots/Picture17.png",
+    "caption": "Moving a connected section preserves its connections.",
+    "pixels": [
+      681,
+      573
+    ]
+  },
+  {
+    "page": "Wiring.htm",
+    "image": "screenshots/Picture18.png",
+    "caption": "A routed clock-to-LED connection.",
+    "pixels": [
+      691,
+      371
+    ]
+  },
+  {
+    "page": "Wiring.htm",
+    "image": "screenshots/Picture19.png",
+    "caption": "The selected wire and its connected components.",
+    "pixels": [
+      691,
+      371
+    ]
+  },
+  {
+    "page": "Wiring.htm",
+    "image": "screenshots/Picture20.png",
+    "caption": "The LED moved while remaining connected.",
+    "pixels": [
+      691,
+      282
+    ]
+  },
+  {
+    "page": "Wiring.htm",
+    "image": "screenshots/Picture21.png",
+    "caption": "An adjusted wire route.",
+    "pixels": [
+      691,
+      282
+    ]
+  },
+  {
+    "page": "Adding_Text.htm",
+    "image": "screenshots/image9.png",
+    "caption": "Find the Label component.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Adding_Text.htm",
+    "image": "screenshots/Picture22.png",
+    "caption": "A text label placed on the canvas.",
+    "pixels": [
+      615,
+      573
+    ]
+  },
+  {
+    "page": "Adding_Text.htm",
+    "image": "screenshots/Picture23.png",
+    "caption": "The current label properties dialog.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Saving_Opening_A_Circuit.htm",
+    "image": "screenshots/image12.png",
+    "caption": "The File menu contains Save and Save As.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Saving_Opening_A_Circuit.htm",
+    "image": "screenshots/image13.png",
+    "caption": "The save dialog. Its appearance depends on your operating system.",
+    "pixels": [
+      760,
+      460
+    ]
+  },
+  {
+    "page": "Saving_Opening_A_Circuit.htm",
+    "image": "screenshots/image23.png",
+    "caption": "Open is available in the File menu and toolbar.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Saving_Opening_A_Circuit.htm",
+    "image": "screenshots/image24.png",
+    "caption": "Choose a saved circuit to open.",
+    "pixels": [
+      760,
+      460
+    ]
+  },
+  {
+    "page": "Printing_Exporting_A_Circuit.htm",
+    "image": "screenshots/image15.png",
+    "caption": "Export as Image in the current File menu.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Printing_Exporting_A_Circuit.htm",
+    "image": "screenshots/image16.png",
+    "caption": "The current image export dialog.",
+    "pixels": [
+      392,
+      393
+    ]
+  },
+  {
+    "page": "Printing_Exporting_A_Circuit.htm",
+    "image": "screenshots/image20.png",
+    "caption": "The circuit remains editable after exporting.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Review.htm",
+    "image": "screenshots/image3.png",
+    "caption": "A complete one-bit full adder.",
+    "pixels": [
+      691,
+      467
+    ]
+  },
+  {
+    "page": "Copying_Pasting.htm",
+    "image": "screenshots/image4-copy.png",
+    "caption": "Select the input section to copy.",
+    "pixels": [
+      691,
+      467
+    ]
+  },
+  {
+    "page": "Copying_Pasting.htm",
+    "image": "screenshots/image5-copy.png",
+    "caption": "A second input section pasted onto the canvas.",
+    "pixels": [
+      691,
+      467
+    ]
+  },
+  {
+    "page": "Copying_Pasting.htm",
+    "image": "screenshots/image6-copy.png",
+    "caption": "The copied section moved below the original.",
+    "pixels": [
+      603,
+      573
+    ]
+  },
+  {
+    "page": "Copying_Pasting.htm",
+    "image": "screenshots/image9-copy.png",
+    "caption": "Fit circuit shows both sections.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Undo_Redo.htm",
+    "image": "screenshots/image38.png",
+    "caption": "Start with the complete adder.",
+    "pixels": [
+      691,
+      467
+    ]
+  },
+  {
+    "page": "Undo_Redo.htm",
+    "image": "screenshots/image12-undo.png",
+    "caption": "The gates selected for deletion.",
+    "pixels": [
+      691,
+      467
+    ]
+  },
+  {
+    "page": "Undo_Redo.htm",
+    "image": "screenshots/image13-undo.png",
+    "caption": "The input section remains after deletion.",
+    "pixels": [
+      225,
+      204
+    ]
+  },
+  {
+    "page": "Undo_Redo.htm",
+    "image": "screenshots/image14-undo.png",
+    "caption": "Undo restores the logic section.",
+    "pixels": [
+      691,
+      467
+    ]
+  },
+  {
+    "page": "Undo_Redo.htm",
+    "image": "screenshots/image15-undo.png",
+    "caption": "Redo reapplies the deletion.",
+    "pixels": [
+      225,
+      204
+    ]
+  },
+  {
+    "page": "Advanced_Navigation.htm",
+    "image": "screenshots/image27.png",
+    "caption": "The full circuit fitted into the current workspace.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Advanced_Navigation.htm",
+    "image": "screenshots/image28.png",
+    "caption": "A closer view of the circuit.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Advanced_Navigation.htm",
+    "image": "screenshots/image29.png",
+    "caption": "Navigation at a closer zoom.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Advanced_Navigation.htm",
+    "image": "screenshots/image30.png",
+    "caption": "A different portion of the circuit in view.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Advanced_Navigation.htm",
+    "image": "screenshots/image32.png",
+    "caption": "Fit circuit restores the complete view.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Stepping.htm",
+    "image": "screenshots/image33.png",
+    "caption": "A clock drives the carry-in signal.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Stepping.htm",
+    "image": "screenshots/image34.png",
+    "caption": "Simulation paused for inspection.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Stepping.htm",
+    "image": "screenshots/image35.png",
+    "caption": "The same circuit after stepping.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Paging.htm",
+    "image": "screenshots/image16-page.png",
+    "caption": "The full adder with three input switches.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Paging.htm",
+    "image": "screenshots/image17-page.png",
+    "caption": "The circuit before separating it across pages.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Paging.htm",
+    "image": "screenshots/image36.png",
+    "caption": "A second page added to the circuit.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Paging.htm",
+    "image": "screenshots/image18-page.png",
+    "caption": "The logic section selected for transfer.",
+    "pixels": [
+      691,
+      467
+    ]
+  },
+  {
+    "page": "Paging.htm",
+    "image": "screenshots/image37.png",
+    "caption": "A blank second page.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Paging.htm",
+    "image": "screenshots/image40.png",
+    "caption": "The adder logic on Page 2.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image65.png",
+    "caption": "The inputs on Page 1.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image64.png",
+    "caption": "Clocks drive A and B.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image66.png",
+    "caption": "The current clock properties dialog.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image67.png",
+    "caption": "A named Sum link makes the output available to the oscilloscope.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image69.png",
+    "caption": "The Oscilloscope command in View.",
+    "pixels": [
+      1000,
+      720
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image72.png",
+    "caption": "The docked oscilloscope before adding feeds.",
+    "pixels": [
+      714,
+      250
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image73.png",
+    "caption": "A single named signal in the oscilloscope.",
+    "pixels": [
+      714,
+      250
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image71.png",
+    "caption": "Several signal feeds displayed together.",
+    "pixels": [
+      714,
+      250
+    ]
+  },
+  {
+    "page": "Oscope_Mode.htm",
+    "image": "screenshots/image74.png",
+    "caption": "Compare input and output waveforms while debugging the adder.",
+    "pixels": [
+      714,
+      250
+    ]
+  },
+  {
+    "page": "Final_Project.htm",
+    "image": "screenshots/image40-final.png",
+    "caption": "The register drives the full-adder inputs. Named links expose Sum and Carry.",
+    "pixels": [
+      691,
+      417
+    ]
+  },
+  {
+    "page": "Final_Project.htm",
+    "image": "screenshots/image77.png",
+    "caption": "The current oscilloscope with all five named feeds.",
+    "pixels": [
+      714,
+      350
+    ]
+  },
+  {
+    "page": "Oscope.htm",
+    "image": "screenshots/image77.png",
+    "caption": "The docked oscilloscope in the current CedarLogic interface.",
+    "pixels": [
+      714,
+      350
+    ]
+  },
+  {
+    "page": "Export_Bitmap.htm",
+    "image": "screenshots/image16.png",
+    "caption": "The current image export controls.",
+    "pixels": [
+      392,
+      393
+    ]
+  },
+  {
+    "page": "Signing_Circuits.htm",
+    "image": "screenshots/preferences-files.png",
+    "caption": "The Files preferences contain Sign username and the autosave interval.",
+    "pixels": [
+      624,
+      534
+    ]
+  },
+  {
+    "page": "Signing_Circuits.htm",
+    "image": "screenshots/sign-circuit.png",
+    "caption": "Choose a circuit status before adding your signature labels.",
+    "pixels": [
+      424,
+      248
+    ]
+  },
+  {
+    "page": "Signing_Circuits.htm",
+    "image": "screenshots/signed-circuit.png",
+    "caption": "A circuit with the example author and status labels.",
+    "pixels": [
+      691,
+      261
+    ]
+  },
+  {
+    "page": "Appearance.htm",
+    "image": "screenshots/preferences-appearance.png",
+    "caption": "The 4.00 theme editor with the Midnight Violet example.",
+    "pixels": [
+      1200,
+      820
+    ]
+  },
+  {
+    "page": "Editor_Preferences.htm",
+    "image": "screenshots/preferences-editor.png",
+    "caption": "The current Editor preferences.",
+    "pixels": [
+      624,
+      534
+    ]
+  },
+  {
+    "page": "Autosave_Recovery.htm",
+    "image": "screenshots/preferences-files.png",
+    "caption": "The autosave interval is set in Files preferences.",
+    "pixels": [
+      624,
+      534
+    ]
+  },
+  {
+    "page": "Appearance.htm",
+    "image": "screenshots/theme-color-picker.png",
+    "caption": "The custom color picker with presets, hue, saturation, brightness and HEX/RGB.",
+    "pixels": [
+      1200,
+      820
+    ]
+  }
+]

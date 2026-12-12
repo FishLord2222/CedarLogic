@@ -1,0 +1,160 @@
+name: Release Build
+
+# Releases are cut by pushing a tag (`task release` does the bump, tag, and
+# push). Everything after that -- builds, changelog, GitHub release, appcast,
+# npm -- happens here.
+on:
+  push:
+    tags:
+      - v*.*.*
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Version tag to build (e.g., v2.3.8); leave empty for a dry run'
+        required: false
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  # The tag being released. On a tag push that is the ref itself.
+  VERSION: ${{ github.event.inputs.tag || (github.ref_type == 'tag' && github.ref_name) || 'dev' }}
+
+jobs:
+  desktop:
+    uses: ./.github/workflows/qt.yml
+
+  build-wasm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Get version
+        id: version
+        run: |
+          VERSION="${{ env.VERSION }}"
+          VERSION="${VERSION#v}"
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+
+      - name: Setup Emscripten
+        uses: emscripten-core/setup-emsdk@v16
+        with:
+          version: latest
+          actions-cache-folder: emsdk-cache
+
+      - name: Setup ccache
+        uses: hendrikmuhs/ccache-action@v1
+        with:
+          key: wasm-emscripten
+
+      - name: Build WASM
+        run: |
+          cd wasm
+          mkdir -p build
+          cd build
+          emcmake cmake .. -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_C_COMPILER_LAUNCHER=ccache \
+            -DCMAKE_CXX_COMPILER_LAUNCHER=ccache
+          emmake make -j$(nproc)
+
+      - name: Package WASM
+        run: |
+          VERSION="${{ steps.version.outputs.version }}"
+          mkdir -p wasm-dist
+          cp wasm/build/cedarlogic.js wasm-dist/
+          cp wasm/build/cedarlogic.wasm wasm-dist/
+          cp wasm/cedarlogic.d.ts wasm-dist/
+          cp wasm/README.md wasm-dist/
+          # Stamp version into package.json
+          sed "s/\"version\": \"0.0.1\"/\"version\": \"${VERSION}\"/" wasm/package.json > wasm-dist/package.json
+          cd wasm-dist
+          tar -czf ../CedarLogic-${VERSION}-wasm.tar.gz .
+
+      - name: Upload WASM artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: wasm-bundle
+          path: CedarLogic-*-wasm.tar.gz
+
+  upload-release:
+    needs: [desktop, build-wasm]
+    runs-on: ubuntu-latest
+    if: github.ref_type == 'tag'
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      # RELEASE_TOKEN is an admin-owned PAT. The default GITHUB_TOKEN cannot
+      # push the appcast commit: master's ruleset requires signatures and
+      # passing status checks, and only repository admins bypass it.
+      - uses: actions/checkout@v7
+        with:
+          ref: master
+          token: ${{ secrets.RELEASE_TOKEN }}
+
+      - name: Get version
+        id: version
+        run: |
+          VERSION="${{ env.VERSION }}"
+          VERSION="${VERSION#v}"  # Remove 'v' prefix
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+
+      - name: Download all artifacts
+        uses: actions/download-artifact@v8
+        with:
+          path: artifacts
+
+      - name: Checksums
+        run: |
+          mkdir -p dist
+          cp artifacts/qt-windows/* artifacts/qt-linux/* artifacts/wasm-bundle/* dist/
+          cd dist && sha256sum * > checksums.txt
+
+      # The announcement lives in the draft release for this tag (see
+      # `task notes`). Everything above the footer marker is hand-written and
+      # kept; the footer below it is regenerated, so re-running the workflow on
+      # a tag is idempotent.
+      - name: Assemble release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ env.VERSION }}
+          RELEASE_VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          gh release view "$TAG" --json body -q .body > existing.md 2>/dev/null || true
+          awk '/^<!-- footer -->$/ { exit } { print }' existing.md > prose.md
+
+          {
+            cat prose.md
+            sed -e "s|__TAG__|$TAG|g" -e "s|__VERSION__|$RELEASE_VERSION|g" \
+              .github/release-footer.md
+          } > release-notes.md
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ env.VERSION }}
+          name: ${{ env.VERSION }}
+          body_path: release-notes.md
+          prerelease: ${{ contains(env.VERSION, '-') }}
+          files: dist/*
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+
+      - name: Publish npm package
+        run: |
+          mkdir -p npm-publish
+          tar -xzf artifacts/wasm-bundle/CedarLogic-*-wasm.tar.gz -C npm-publish
+          cd npm-publish
+          PKG_NAME=$(node -p "require('./package.json').name")
+          PKG_VERSION=$(node -p "require('./package.json').version")
+          # Skip publish if this version already exists on npm
+          if npm view "${PKG_NAME}@${PKG_VERSION}" version 2>/dev/null; then
+            echo "Version ${PKG_VERSION} already published to npm, skipping."
+          else
+            npm publish --access public
+          fi

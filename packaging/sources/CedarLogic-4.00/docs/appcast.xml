@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>CedarLogic Updates</title>
+    <link>https://taciturnaxolotl.github.io/CedarLogic/appcast.xml</link>
+    <description>Most recent updates to CedarLogic</description>
+    <language>en</language>
+    <!-- macOS -->
+    <item>
+      <title>Version 3.0.1</title>
+      <pubDate>Sat, 15 Aug 2026 12:17:41 +0000</pubDate>
+      <sparkle:version>3.0.1</sparkle:version>
+      <sparkle:shortVersionString>3.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Minor patch release fixing some bugs with the autosave and recovery system</p>
+<p><b>Full Changelog</b>: https://github.com/taciturnaxolotl/CedarLogic/compare/v3.0.0...v3.0.1</p>]]></description>
+      <enclosure
+        url="https://github.com/taciturnaxolotl/CedarLogic/releases/download/v3.0.1/CedarLogic-3.0.1-Darwin.dmg"
+        sparkle:edSignature="w6rjHngijO6zAs6Fyo/MDwvSEsvKP48nkldnHjHqzwECu8pqYN8xhaWcRNULF7KdUXk0I+seRU322BFRiEeKAQ=="
+        length="14278024"
+        type="application/octet-stream"
+        sparkle:os="macos"/>
+    </item>
+  </channel>
+</rss>

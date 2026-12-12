@@ -1,0 +1,64 @@
+name: Qt desktop validation
+on:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  skia:
+    uses: ./.github/workflows/skia.yml
+  desktop:
+    needs: skia
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-22.04, platform: linux, arch: gcc_64, download_arch: linux_gcc_64, skia: linux}
+          - {os: windows-2022, platform: windows, arch: msvc2022_64, download_arch: win64_msvc2022_64, skia: windows-qt}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v7
+        with:
+          name: skia-${{ matrix.skia }}
+          path: skia-dist
+      - name: Linux dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ninja-build libfontconfig1-dev libgl1-mesa-dev libxkbcommon-dev libxcb-cursor0
+      - name: Install Qt SDK
+        shell: bash
+        run: |
+          python -m pip install aqtinstall==3.3.0
+          if [ "${{ runner.os }}" = "Linux" ]; then
+            python -m aqt install-qt linux desktop 6.8.3 linux_gcc_64 -O Qt --archives qtbase qtdeclarative qtsvg icu qtwayland
+          else
+            python -m aqt install-qt windows desktop 6.8.3 win64_msvc2022_64 -O Qt --archives qtbase qtdeclarative qtsvg
+          fi
+      - name: Configure
+        shell: bash
+        run: |
+          extra=()
+          if [ "${{ runner.os }}" = "Windows" ]; then extra=(-A x64); else extra=(-G Ninja); fi
+          cmake -S . -B build-qt "${extra[@]}" -DBUILD_TESTING=ON -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_PREFIX_PATH="$PWD/Qt/6.8.3/${{ matrix.arch }}" -DSKIA_ROOT="$PWD/skia-dist" -DUSE_SYSTEM_SKIA=OFF
+      - name: Build and test
+        shell: bash
+        env:
+          QT_QPA_PLATFORM: offscreen
+          QT_PLUGIN_PATH: ${{ github.workspace }}/Qt/6.8.3/${{ matrix.arch }}/plugins
+        run: |
+          export PATH="$PWD/Qt/6.8.3/${{ matrix.arch }}/bin:$PATH"
+          cmake --build build-qt --config Release --parallel 4
+          ctest --test-dir build-qt -C Release --output-on-failure
+      - name: Package desktop
+        shell: bash
+        run: python tools/package-desktop.py --build build-qt --sdk "Qt/6.8.3/${{ matrix.arch }}" --output desktop-dist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: qt-${{ matrix.platform }}
+          path: |
+            desktop-dist/*.zip
+            desktop-dist/*.tar.gz

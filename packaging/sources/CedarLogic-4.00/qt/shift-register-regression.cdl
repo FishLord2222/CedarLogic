@@ -1,0 +1,4830 @@
+(cedarlogic
+  (version 3)
+  (generator "CedarLogic 3.0.6 | 2026-10- 6 09:19:17")
+  (page 0
+    (gate "CC_PULSE"
+      (uuid "19")
+      (at -3.5 -27.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.75,-0.75,0.75,0.75")
+      (gparam "PULSE_WIDTH" "1"))
+    (gate "AE_DFF_LOW"
+      (uuid "49")
+      (at 5.5 -20)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "50")
+      (at 0.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "51")
+      (at 0.5 -15)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "52")
+      (at 10.5 -18)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "54")
+      (at 10.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "56")
+      (at 10 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "58")
+      (at 10 -22)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AE_DFF_LOW"
+      (uuid "59")
+      (at 17.5 -20)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "60")
+      (at 12.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "62")
+      (at 12.5 -18)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "64")
+      (at 22.5 -18)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "66")
+      (at 22.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "67")
+      (at 22 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "68")
+      (at 22 -22)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AE_DFF_LOW"
+      (uuid "70")
+      (at 29.5 -20)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "72")
+      (at 24.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "74")
+      (at 24.5 -18)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "76")
+      (at 34.5 -18)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "78")
+      (at 34.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "80")
+      (at 34 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "81")
+      (at 34 -22)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AE_DFF_LOW"
+      (uuid "82")
+      (at 41.5 -20)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "1")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "83")
+      (at 36.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "84")
+      (at 36.5 -18)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "86")
+      (at 46.5 -18)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "144")
+      (at 46.5 -27.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "146")
+      (at 46 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "148")
+      (at 46 -22)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_TOGGLE"
+      (uuid "150")
+      (at -3 -18)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "BB_CLOCK"
+      (uuid "152")
+      (at -4.5 -32)
+      (angle 0)
+      (lparam "HALF_CYCLE" "5"))
+    (gate "AA_LABEL"
+      (uuid "154")
+      (at 12.5 -31)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Shift Register")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "156")
+      (at 5.5 -3)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "158")
+      (at 17.5 -3)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "160")
+      (at 29.5 -3)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "162")
+      (at 41.5 -3)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "164")
+      (at 5.5 -1)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "166")
+      (at 17.5 -1)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "168")
+      (at 29.5 -1)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "169")
+      (at 41.5 -1)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_LABEL"
+      (uuid "170")
+      (at -16 -20)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Shift Input,SI")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "EE_VDD"
+      (uuid "285")
+      (at 5.5 -14.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "EE_VDD"
+      (uuid "320")
+      (at 7 -25)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (wire
+      (ids "5")
+      (seg "1" h
+        (pts -1 -18 2.5 -18)
+        (connect "49" "IN_0")
+        (connect "150" "OUT_0")))
+    (wire
+      (ids "6")
+      (seg "1" h
+        (pts -1.5 -27.5 -0.5 -27.5)
+        (connect "50" "N_in0")
+        (connect "19" "OUT_0")))
+    (wire
+      (ids "124")
+      (seg "1" h
+        (pts 8.5 -18 9.5 -18)
+        (connect "52" "N_in0")
+        (connect "49" "OUT_0")
+        (cross 9 "4"))
+      (seg "4" v
+        (pts 9 -19.5 9 -18)
+        (connect "56" "N_in0")
+        (cross -18 "1")))
+    (wire
+      (ids "125")
+      (seg "1" h
+        (pts 1.5 -27.5 9.5 -27.5)
+        (connect "54" "N_in0")
+        (connect "50" "N_in1")
+        (cross 2.5 "3"))
+      (seg "3" v
+        (pts 2.5 -27.5 2.5 -21)
+        (connect "49" "clock")
+        (cross -27.5 "1")))
+    (wire
+      (ids "126")
+      (seg "0" v
+        (pts 10 -21 10 -20.5)
+        (connect "58" "N_in3")
+        (connect "56" "N_in2")))
+    (wire
+      (ids "127")
+      (seg "1" h
+        (pts 12.5 -18 14.5 -18)
+        (connect "62" "N_in1")
+        (connect "59" "IN_0")
+        (cross 12.5 "4"))
+      (seg "4" v
+        (pts 12.5 -18 12.5 -14)
+        (cross -18 "1")
+        (cross -14 "5"))
+      (seg "5" h
+        (pts 12.5 -14 41.5 -14)
+        (cross 12.5 "4")
+        (cross 41.5 "6"))
+      (seg "6" v
+        (pts 41.5 -14 41.5 -4)
+        (connect "162" "N_in0")
+        (cross -14 "5")))
+    (wire
+      (ids "128")
+      (seg "1" h
+        (pts 20.5 -18 21.5 -18)
+        (connect "64" "N_in0")
+        (connect "59" "OUT_0")
+        (cross 21 "4"))
+      (seg "4" v
+        (pts 21 -19.5 21 -10.5)
+        (connect "67" "N_in0")
+        (cross -18 "1")
+        (cross -10.5 "9"))
+      (seg "9" h
+        (pts 21 -10.5 29.5 -10.5)
+        (cross 21 "4")
+        (cross 29.5 "10"))
+      (seg "10" v
+        (pts 29.5 -10.5 29.5 -4)
+        (connect "160" "N_in0")
+        (cross -10.5 "9")))
+    (wire
+      (ids "129")
+      (seg "1" h
+        (pts 13.5 -27.5 21.5 -27.5)
+        (connect "66" "N_in0")
+        (connect "60" "N_in1")
+        (cross 14.5 "3"))
+      (seg "3" v
+        (pts 14.5 -27.5 14.5 -21)
+        (connect "59" "clock")
+        (cross -27.5 "1")))
+    (wire
+      (ids "130")
+      (seg "0" v
+        (pts 22 -21 22 -20.5)
+        (connect "68" "N_in3")
+        (connect "67" "N_in2")))
+    (wire
+      (ids "131")
+      (seg "0" v
+        (pts 11.5 -27.5 11.5 -27.5)
+        (connect "54" "N_in1")
+        (connect "60" "N_in0")))
+    (wire
+      (ids "132")
+      (seg "0" v
+        (pts 11.5 -18 11.5 -18)
+        (connect "52" "N_in1")
+        (connect "62" "N_in0")))
+    (wire
+      (ids "133")
+      (seg "1" h
+        (pts 25.5 -18 26.5 -18)
+        (connect "74" "N_in1")
+        (connect "70" "IN_0")))
+    (wire
+      (ids "134")
+      (seg "1" h
+        (pts 17.5 -13 33 -13)
+        (cross 17.5 "8")
+        (cross 33 "4"))
+      (seg "4" v
+        (pts 33 -19.5 33 -13)
+        (connect "80" "N_in0")
+        (cross -18 "11")
+        (cross -13 "1"))
+      (seg "8" v
+        (pts 17.5 -13 17.5 -4)
+        (connect "158" "N_in0")
+        (cross -13 "1"))
+      (seg "11" h
+        (pts 32.5 -18 33.5 -18)
+        (connect "76" "N_in0")
+        (connect "70" "OUT_0")
+        (cross 33 "4")))
+    (wire
+      (ids "135")
+      (seg "1" h
+        (pts 25.5 -27.5 33.5 -27.5)
+        (connect "78" "N_in0")
+        (connect "72" "N_in1")
+        (cross 26.5 "3"))
+      (seg "3" v
+        (pts 26.5 -27.5 26.5 -21)
+        (connect "70" "clock")
+        (cross -27.5 "1")))
+    (wire
+      (ids "136")
+      (seg "0" v
+        (pts 34 -21 34 -20.5)
+        (connect "81" "N_in3")
+        (connect "80" "N_in2")))
+    (wire
+      (ids "137")
+      (seg "0" v
+        (pts 23.5 -27.5 23.5 -27.5)
+        (connect "66" "N_in1")
+        (connect "72" "N_in0")))
+    (wire
+      (ids "138")
+      (seg "0" v
+        (pts 23.5 -18 23.5 -18)
+        (connect "64" "N_in1")
+        (connect "74" "N_in0")))
+    (wire
+      (ids "139")
+      (seg "1" h
+        (pts 37.5 -18 38.5 -18)
+        (connect "84" "N_in1")
+        (connect "82" "IN_0")))
+    (wire
+      (ids "140")
+      (seg "1" h
+        (pts 5.5 -12 45 -12)
+        (cross 5.5 "8")
+        (cross 45 "4"))
+      (seg "4" v
+        (pts 45 -19.5 45 -12)
+        (connect "146" "N_in0")
+        (cross -18 "11")
+        (cross -12 "1"))
+      (seg "8" v
+        (pts 5.5 -12 5.5 -4)
+        (connect "156" "N_in0")
+        (cross -12 "1"))
+      (seg "11" h
+        (pts 44.5 -18 45.5 -18)
+        (connect "86" "N_in0")
+        (connect "82" "OUT_0")
+        (cross 45 "4")))
+    (wire
+      (ids "141")
+      (seg "1" h
+        (pts 37.5 -27.5 45.5 -27.5)
+        (connect "144" "N_in0")
+        (connect "83" "N_in1")
+        (cross 38.5 "3"))
+      (seg "3" v
+        (pts 38.5 -27.5 38.5 -21)
+        (connect "82" "clock")
+        (cross -27.5 "1")))
+    (wire
+      (ids "142")
+      (seg "0" v
+        (pts 46 -21 46 -20.5)
+        (connect "148" "N_in3")
+        (connect "146" "N_in2")))
+    (wire
+      (ids "143")
+      (seg "0" v
+        (pts 35.5 -18 35.5 -18)
+        (connect "76" "N_in1")
+        (connect "84" "N_in0")))
+    (wire
+      (ids "144")
+      (seg "0" v
+        (pts 35.5 -27.5 35.5 -27.5)
+        (connect "78" "N_in1")
+        (connect "83" "N_in0")))
+    (wire
+      (ids "147")
+      (seg "0" v
+        (pts 5.5 -2 5.5 -2)
+        (connect "156" "N_in1")
+        (connect "164" "N_in2")))
+    (wire
+      (ids "148")
+      (seg "0" v
+        (pts 17.5 -2 17.5 -2)
+        (connect "158" "N_in1")
+        (connect "166" "N_in2")))
+    (wire
+      (ids "149")
+      (seg "0" v
+        (pts 29.5 -2 29.5 -2)
+        (connect "160" "N_in1")
+        (connect "168" "N_in2")))
+    (wire
+      (ids "150")
+      (seg "0" v
+        (pts 41.5 -2 41.5 -2)
+        (connect "162" "N_in1")
+        (connect "169" "N_in2")))
+    (wire
+      (ids "254")
+      (seg "0" v
+        (pts 5.5 -16 5.5 -15.5)
+        (connect "285" "OUT_0")
+        (connect "49" "set")))
+    (wire
+      (ids "255")
+      (seg "0" v
+        (pts 5.5 -26 5.5 -24)
+        (connect "49" "clear")
+        (cross -26 "2"))
+      (seg "2" h
+        (pts 5.5 -26 7 -26)
+        (connect "320" "OUT_0")
+        (cross 5.5 "0")))
+    (wire
+      (ids "372")
+      (seg "1" h
+        (pts -0.5 4 47.5 4)
+        (cross -0.5 "3")
+        (cross 47.5 "4"))
+      (seg "3" v
+        (pts -0.5 -15 -0.5 4)
+        (connect "51" "N_in0")
+        (cross 4 "1"))
+      (seg "4" v
+        (pts 47.5 -18 47.5 4)
+        (connect "86" "N_in1")
+        (cross 4 "1"))))
+  (page 1
+    (gate "AA_LABEL"
+      (uuid "1")
+      (at 56 -24)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Shift Enb")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "BA_SHIFT_REGISTER_4"
+      (uuid "2")
+      (at 36 -24)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-1.3,0.8,1.3")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "AA_LABEL"
+      (uuid "3")
+      (at 56 -27)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Load Enb")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "4")
+      (at 46 -8)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Priority is")
+      (gparam "TEXT_HEIGHT" "1"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "5")
+      (at 28.5 -12.5)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "9"))
+    (gate "AA_LABEL"
+      (uuid "6")
+      (at 56 -29.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Direction")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_TOGGLE"
+      (uuid "7")
+      (at 52.5 -22)
+      (angle 180)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "9")
+      (at 45 -10.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Reset, Load, Shift, Hold")
+      (gparam "TEXT_HEIGHT" "1"))
+    (gate "AA_TOGGLE"
+      (uuid "11")
+      (at 47 -24)
+      (angle 180)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_TOGGLE"
+      (uuid "13")
+      (at 46.5 -27.5)
+      (angle 180)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_TOGGLE"
+      (uuid "14")
+      (at 46.5 -29.5)
+      (angle 180)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "GA_LED"
+      (uuid "15")
+      (at 29 -22)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_TOGGLE"
+      (uuid "18")
+      (at 26 -24)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "CC_PULSE"
+      (uuid "21")
+      (at 27 -27)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.75,-0.75,0.75,0.75")
+      (gparam "PULSE_WIDTH" "1"))
+    (gate "GA_LED"
+      (uuid "23")
+      (at 41 -30.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "25")
+      (at 38 -30.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "27")
+      (at 35 -30.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "GA_LED"
+      (uuid "29")
+      (at 32 -30.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_LABEL"
+      (uuid "30")
+      (at 15 -20)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Shift Out Data")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "31")
+      (at 14 -23.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Synch Reset")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "32")
+      (at 19.5 -28)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Clock")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "33")
+      (at 48 -16.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Shift IN Data")
+      (gparam "TEXT_HEIGHT" "2"))
+    (wire
+      (ids "2")
+      (seg "0" v
+        (pts 34.5 -20.5 34.5 -9.5)
+        (connect "2" "IN_3")
+        (cross -9.5 "1"))
+      (seg "1" h
+        (pts 33.5 -9.5 34.5 -9.5)
+        (connect "5" "OUT_3")
+        (cross 34.5 "0")))
+    (wire
+      (ids "16")
+      (seg "0" v
+        (pts 35.5 -20.5 35.5 -11.5)
+        (connect "2" "IN_2")
+        (cross -11.5 "1"))
+      (seg "1" h
+        (pts 33.5 -11.5 35.5 -11.5)
+        (connect "5" "OUT_2")
+        (cross 35.5 "0")))
+    (wire
+      (ids "17")
+      (seg "0" v
+        (pts 36.5 -20.5 36.5 -13.5)
+        (connect "2" "IN_1")
+        (cross -13.5 "1"))
+      (seg "1" h
+        (pts 33.5 -13.5 36.5 -13.5)
+        (connect "5" "OUT_1")
+        (cross 36.5 "0")))
+    (wire
+      (ids "18")
+      (seg "0" v
+        (pts 37.5 -20.5 37.5 -15.5)
+        (connect "2" "IN_0")
+        (cross -15.5 "1"))
+      (seg "1" h
+        (pts 33.5 -15.5 37.5 -15.5)
+        (connect "5" "OUT_0")
+        (cross 37.5 "0")))
+    (wire
+      (ids "19")
+      (seg "1" h
+        (pts 41 -22 50.5 -22)
+        (connect "7" "OUT_0")
+        (cross 41 "3"))
+      (seg "3" v
+        (pts 41 -22.5 41 -22)
+        (connect "2" "carry_in")
+        (cross -22 "1")))
+    (wire
+      (ids "31")
+      (seg "3" h
+        (pts 41 -24 45 -24)
+        (connect "2" "shift_enable")
+        (connect "11" "OUT_0")))
+    (wire
+      (ids "32")
+      (seg "2" v
+        (pts 44 -27.5 44 -25)
+        (cross -27.5 "4")
+        (cross -25 "3"))
+      (seg "3" h
+        (pts 41 -25 44 -25)
+        (connect "2" "load")
+        (cross 44 "2"))
+      (seg "4" h
+        (pts 44 -27.5 44.5 -27.5)
+        (connect "13" "OUT_0")
+        (cross 44 "2")))
+    (wire
+      (ids "33")
+      (seg "0" v
+        (pts 43 -29.5 43 -26)
+        (cross -29.5 "1")
+        (cross -26 "2"))
+      (seg "1" h
+        (pts 43 -29.5 44.5 -29.5)
+        (connect "14" "OUT_0")
+        (cross 43 "0"))
+      (seg "2" h
+        (pts 41 -26 43 -26)
+        (connect "2" "shift_left")
+        (cross 43 "0")))
+    (wire
+      (ids "34")
+      (seg "1" h
+        (pts 30 -22 31 -22)
+        (connect "15" "N_in1")
+        (cross 31 "4"))
+      (seg "4" v
+        (pts 31 -22.5 31 -22)
+        (connect "2" "carry_out")
+        (cross -22 "1")))
+    (wire
+      (ids "35")
+      (seg "1" h
+        (pts 28 -24 31 -24)
+        (connect "18" "OUT_0")
+        (connect "2" "clear")))
+    (wire
+      (ids "36")
+      (seg "0" v
+        (pts 30 -27 30 -25)
+        (cross -27 "1")
+        (cross -25 "2"))
+      (seg "1" h
+        (pts 29 -27 30 -27)
+        (connect "21" "OUT_0")
+        (cross 30 "0"))
+      (seg "2" h
+        (pts 30 -25 31 -25)
+        (connect "2" "clock")
+        (cross 30 "0")))
+    (wire
+      (ids "37")
+      (seg "0" v
+        (pts 41 -29.5 41 -28.5)
+        (connect "23" "N_in3")
+        (cross -28.5 "2"))
+      (seg "1" v
+        (pts 37.5 -28.5 37.5 -27.5)
+        (connect "2" "OUT_0")
+        (cross -28.5 "2"))
+      (seg "2" h
+        (pts 37.5 -28.5 41 -28.5)
+        (cross 37.5 "1")
+        (cross 41 "0")))
+    (wire
+      (ids "38")
+      (seg "0" v
+        (pts 38 -29.5 38 -29)
+        (connect "25" "N_in3")
+        (cross -29 "2"))
+      (seg "1" v
+        (pts 36.5 -29 36.5 -27.5)
+        (connect "2" "OUT_1")
+        (cross -29 "2"))
+      (seg "2" h
+        (pts 36.5 -29 38 -29)
+        (cross 36.5 "1")
+        (cross 38 "0")))
+    (wire
+      (ids "39")
+      (seg "0" v
+        (pts 35 -29.5 35 -28.5)
+        (connect "27" "N_in3")
+        (cross -28.5 "2"))
+      (seg "1" v
+        (pts 35.5 -28.5 35.5 -27.5)
+        (connect "2" "OUT_2")
+        (cross -28.5 "2"))
+      (seg "2" h
+        (pts 35 -28.5 35.5 -28.5)
+        (cross 35 "0")
+        (cross 35.5 "1")))
+    (wire
+      (ids "40")
+      (seg "0" v
+        (pts 32 -29.5 32 -28.5)
+        (connect "29" "N_in3")
+        (cross -28.5 "2"))
+      (seg "1" v
+        (pts 34.5 -28.5 34.5 -27.5)
+        (connect "2" "OUT_3")
+        (cross -28.5 "2"))
+      (seg "2" h
+        (pts 32 -28.5 34.5 -28.5)
+        (cross 32 "0")
+        (cross 34.5 "1"))))
+  (page 2
+    (gate "HA_JUNC_2"
+      (uuid "186")
+      (at 4 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AA_TOGGLE"
+      (uuid "187")
+      (at -1 -37.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "188")
+      (at 3.5 -34.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Shift/Hold")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "189")
+      (at 4 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "190")
+      (at 4 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "191")
+      (at 22 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "192")
+      (at 4 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "193")
+      (at 22 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_DFF_LOW"
+      (uuid "194")
+      (at 15.5 -43.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "195")
+      (at 22 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "196")
+      (at 20 -41.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_MUX_2x1"
+      (uuid "197")
+      (at 9 -41.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "198")
+      (at 22 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "199")
+      (at 24 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "200")
+      (at 24 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "201")
+      (at 24 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "202")
+      (at 42 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "203")
+      (at 24 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "204")
+      (at 42 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_DFF_LOW"
+      (uuid "205")
+      (at 35.5 -43.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "206")
+      (at 42 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "207")
+      (at 40 -41.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_MUX_2x1"
+      (uuid "208")
+      (at 29 -41.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "209")
+      (at 42 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "210")
+      (at 44 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "211")
+      (at 44 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "212")
+      (at 44 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "213")
+      (at 62 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "214")
+      (at 44 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "215")
+      (at 62 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_DFF_LOW"
+      (uuid "216")
+      (at 55.5 -43.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "217")
+      (at 62 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "218")
+      (at 60 -41.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_MUX_2x1"
+      (uuid "219")
+      (at 49 -41.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "220")
+      (at 62 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "221")
+      (at 64 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "222")
+      (at 64 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "223")
+      (at 64 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "224")
+      (at 82 -37.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "225")
+      (at 64 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "226")
+      (at 82 -48.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_DFF_LOW"
+      (uuid "227")
+      (at 75.5 -43.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "228")
+      (at 82 -50.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "229")
+      (at 80 -41.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_MUX_2x1"
+      (uuid "230")
+      (at 69 -41.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "231")
+      (at 82 -40.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AA_TOGGLE"
+      (uuid "232")
+      (at -3 -40.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "CC_PULSE"
+      (uuid "233")
+      (at -3.5 -50.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.75,-0.75,0.75,0.75")
+      (gparam "PULSE_WIDTH" "1"))
+    (gate "AA_TOGGLE"
+      (uuid "234")
+      (at 1 -48.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "235")
+      (at -6.5 -40)
+      (angle 0)
+      (gparam "LABEL_TEXT" "SI")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "236")
+      (at -0.5 -45.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "/Reset")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "237")
+      (at -4.5 -53.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Clk")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "238")
+      (at 40 -34)
+      (angle 0)
+      (gparam "LABEL_TEXT" "4bit Shift Register with Hold")
+      (gparam "TEXT_HEIGHT" "2"))
+    (wire
+      (ids "170")
+      (seg "1" h
+        (pts 18.5 -41.5 19 -41.5)
+        (connect "196" "N_in0")
+        (connect "194" "OUT_0")))
+    (wire
+      (ids "171")
+      (seg "1" h
+        (pts 5 -50.5 21 -50.5)
+        (connect "189" "N_in1")
+        (connect "195" "N_in0")
+        (cross 12.5 "3"))
+      (seg "3" v
+        (pts 12.5 -50.5 12.5 -44.5)
+        (connect "194" "clock")
+        (cross -50.5 "1")))
+    (wire
+      (ids "172")
+      (seg "1" h
+        (pts 11 -41.5 12.5 -41.5)
+        (connect "197" "OUT")
+        (connect "194" "IN_0")))
+    (wire
+      (ids "173")
+      (seg "1" h
+        (pts 5 -40.5 7 -40.5)
+        (connect "186" "N_in1")
+        (connect "197" "IN_1")))
+    (wire
+      (ids "174")
+      (seg "0" v
+        (pts 9 -39 9 -37.5)
+        (connect "197" "SEL_0")
+        (cross -37.5 "1"))
+      (seg "1" h
+        (pts 5 -37.5 21 -37.5)
+        (connect "191" "N_in0")
+        (connect "190" "N_in1")
+        (cross 9 "0")))
+    (wire
+      (ids "175")
+      (seg "1" h
+        (pts 5 -48.5 21 -48.5)
+        (connect "192" "N_in1")
+        (connect "193" "N_in0")
+        (cross 15.5 "4"))
+      (seg "4" v
+        (pts 15.5 -48.5 15.5 -47.5)
+        (connect "194" "clear")
+        (cross -48.5 "1")))
+    (wire
+      (ids "176")
+      (seg "0" v
+        (pts 21 -41.5 21 -38.5)
+        (connect "198" "N_in0")
+        (connect "196" "N_in1")
+        (cross -38.5 "2"))
+      (seg "2" h
+        (pts 6 -38.5 21 -38.5)
+        (cross 6 "3")
+        (cross 21 "0"))
+      (seg "3" v
+        (pts 6 -42.5 6 -38.5)
+        (cross -42.5 "11")
+        (cross -38.5 "2"))
+      (seg "11" h
+        (pts 6 -42.5 7 -42.5)
+        (connect "197" "IN_0")
+        (cross 6 "3")))
+    (wire
+      (ids "177")
+      (seg "1" h
+        (pts 38.5 -41.5 39 -41.5)
+        (connect "207" "N_in0")
+        (connect "205" "OUT_0")))
+    (wire
+      (ids "178")
+      (seg "1" h
+        (pts 25 -50.5 41 -50.5)
+        (connect "206" "N_in0")
+        (connect "200" "N_in1")
+        (cross 32.5 "3"))
+      (seg "3" v
+        (pts 32.5 -50.5 32.5 -44.5)
+        (connect "205" "clock")
+        (cross -50.5 "1")))
+    (wire
+      (ids "179")
+      (seg "1" h
+        (pts 31 -41.5 32.5 -41.5)
+        (connect "208" "OUT")
+        (connect "205" "IN_0")))
+    (wire
+      (ids "180")
+      (seg "1" h
+        (pts 25 -40.5 27 -40.5)
+        (connect "208" "IN_1")
+        (connect "199" "N_in1")))
+    (wire
+      (ids "181")
+      (seg "0" v
+        (pts 29 -39 29 -37.5)
+        (connect "208" "SEL_0")
+        (cross -37.5 "1"))
+      (seg "1" h
+        (pts 25 -37.5 41 -37.5)
+        (connect "202" "N_in0")
+        (connect "201" "N_in1")
+        (cross 29 "0")))
+    (wire
+      (ids "182")
+      (seg "1" h
+        (pts 25 -48.5 41 -48.5)
+        (connect "204" "N_in0")
+        (connect "203" "N_in1")
+        (cross 35.5 "4"))
+      (seg "4" v
+        (pts 35.5 -48.5 35.5 -47.5)
+        (connect "205" "clear")
+        (cross -48.5 "1")))
+    (wire
+      (ids "183")
+      (seg "0" v
+        (pts 41 -41.5 41 -38.5)
+        (connect "209" "N_in0")
+        (connect "207" "N_in1")
+        (cross -38.5 "2"))
+      (seg "2" h
+        (pts 26 -38.5 41 -38.5)
+        (cross 26 "3")
+        (cross 41 "0"))
+      (seg "3" v
+        (pts 26 -42.5 26 -38.5)
+        (cross -42.5 "11")
+        (cross -38.5 "2"))
+      (seg "11" h
+        (pts 26 -42.5 27 -42.5)
+        (connect "208" "IN_0")
+        (cross 26 "3")))
+    (wire
+      (ids "184")
+      (seg "0" v
+        (pts 23 -37.5 23 -37.5)
+        (connect "201" "N_in0")
+        (connect "191" "N_in1")))
+    (wire
+      (ids "185")
+      (seg "0" v
+        (pts 23 -48.5 23 -48.5)
+        (connect "193" "N_in1")
+        (connect "203" "N_in0")))
+    (wire
+      (ids "186")
+      (seg "0" v
+        (pts 23 -40.5 23 -40.5)
+        (connect "198" "N_in1")
+        (connect "199" "N_in0")))
+    (wire
+      (ids "187")
+      (seg "0" v
+        (pts 23 -50.5 23 -50.5)
+        (connect "195" "N_in1")
+        (connect "200" "N_in0")))
+    (wire
+      (ids "188")
+      (seg "1" h
+        (pts 58.5 -41.5 59 -41.5)
+        (connect "218" "N_in0")
+        (connect "216" "OUT_0")))
+    (wire
+      (ids "189")
+      (seg "1" h
+        (pts 45 -50.5 61 -50.5)
+        (connect "217" "N_in0")
+        (connect "211" "N_in1")
+        (cross 52.5 "3"))
+      (seg "3" v
+        (pts 52.5 -50.5 52.5 -44.5)
+        (connect "216" "clock")
+        (cross -50.5 "1")))
+    (wire
+      (ids "190")
+      (seg "1" h
+        (pts 51 -41.5 52.5 -41.5)
+        (connect "219" "OUT")
+        (connect "216" "IN_0")))
+    (wire
+      (ids "191")
+      (seg "1" h
+        (pts 45 -40.5 47 -40.5)
+        (connect "219" "IN_1")
+        (connect "210" "N_in1")))
+    (wire
+      (ids "192")
+      (seg "0" v
+        (pts 49 -39 49 -37.5)
+        (connect "219" "SEL_0")
+        (cross -37.5 "1"))
+      (seg "1" h
+        (pts 45 -37.5 61 -37.5)
+        (connect "213" "N_in0")
+        (connect "212" "N_in1")
+        (cross 49 "0")))
+    (wire
+      (ids "193")
+      (seg "1" h
+        (pts 45 -48.5 61 -48.5)
+        (connect "215" "N_in0")
+        (connect "214" "N_in1")
+        (cross 55.5 "4"))
+      (seg "4" v
+        (pts 55.5 -48.5 55.5 -47.5)
+        (connect "216" "clear")
+        (cross -48.5 "1")))
+    (wire
+      (ids "194")
+      (seg "0" v
+        (pts 61 -41.5 61 -38.5)
+        (connect "220" "N_in0")
+        (connect "218" "N_in1")
+        (cross -38.5 "2"))
+      (seg "2" h
+        (pts 46 -38.5 61 -38.5)
+        (cross 46 "3")
+        (cross 61 "0"))
+      (seg "3" v
+        (pts 46 -42.5 46 -38.5)
+        (cross -42.5 "11")
+        (cross -38.5 "2"))
+      (seg "11" h
+        (pts 46 -42.5 47 -42.5)
+        (connect "219" "IN_0")
+        (cross 46 "3")))
+    (wire
+      (ids "195")
+      (seg "0" v
+        (pts 43 -37.5 43 -37.5)
+        (connect "202" "N_in1")
+        (connect "212" "N_in0")))
+    (wire
+      (ids "196")
+      (seg "0" v
+        (pts 43 -40.5 43 -40.5)
+        (connect "209" "N_in1")
+        (connect "210" "N_in0")))
+    (wire
+      (ids "197")
+      (seg "0" v
+        (pts 43 -50.5 43 -50.5)
+        (connect "206" "N_in1")
+        (connect "211" "N_in0")))
+    (wire
+      (ids "198")
+      (seg "0" v
+        (pts 43 -48.5 43 -48.5)
+        (connect "204" "N_in1")
+        (connect "214" "N_in0")))
+    (wire
+      (ids "199")
+      (seg "3" h
+        (pts 78.5 -41.5 79 -41.5)
+        (connect "229" "N_in0")
+        (connect "227" "OUT_0")))
+    (wire
+      (ids "200")
+      (seg "1" h
+        (pts 65 -50.5 81 -50.5)
+        (connect "228" "N_in0")
+        (connect "222" "N_in1")
+        (cross 72.5 "3"))
+      (seg "3" v
+        (pts 72.5 -50.5 72.5 -44.5)
+        (connect "227" "clock")
+        (cross -50.5 "1")))
+    (wire
+      (ids "201")
+      (seg "1" h
+        (pts 71 -41.5 72.5 -41.5)
+        (connect "230" "OUT")
+        (connect "227" "IN_0")))
+    (wire
+      (ids "202")
+      (seg "1" h
+        (pts 65 -40.5 67 -40.5)
+        (connect "230" "IN_1")
+        (connect "221" "N_in1")))
+    (wire
+      (ids "203")
+      (seg "0" v
+        (pts 69 -39 69 -37.5)
+        (connect "230" "SEL_0")
+        (cross -37.5 "1"))
+      (seg "1" h
+        (pts 65 -37.5 81 -37.5)
+        (connect "224" "N_in0")
+        (connect "223" "N_in1")
+        (cross 69 "0")))
+    (wire
+      (ids "204")
+      (seg "1" h
+        (pts 65 -48.5 81 -48.5)
+        (connect "226" "N_in0")
+        (connect "225" "N_in1")
+        (cross 75.5 "4"))
+      (seg "4" v
+        (pts 75.5 -48.5 75.5 -47.5)
+        (connect "227" "clear")
+        (cross -48.5 "1")))
+    (wire
+      (ids "205")
+      (seg "0" v
+        (pts 81 -41.5 81 -38.5)
+        (connect "231" "N_in0")
+        (connect "229" "N_in1")
+        (cross -38.5 "2"))
+      (seg "2" h
+        (pts 66 -38.5 81 -38.5)
+        (cross 66 "3")
+        (cross 81 "0"))
+      (seg "3" v
+        (pts 66 -42.5 66 -38.5)
+        (cross -42.5 "11")
+        (cross -38.5 "2"))
+      (seg "11" h
+        (pts 66 -42.5 67 -42.5)
+        (connect "230" "IN_0")
+        (cross 66 "3")))
+    (wire
+      (ids "206")
+      (seg "0" v
+        (pts 63 -40.5 63 -40.5)
+        (connect "220" "N_in1")
+        (connect "221" "N_in0")))
+    (wire
+      (ids "207")
+      (seg "0" v
+        (pts 63 -50.5 63 -50.5)
+        (connect "217" "N_in1")
+        (connect "222" "N_in0")))
+    (wire
+      (ids "208")
+      (seg "0" v
+        (pts 63 -37.5 63 -37.5)
+        (connect "213" "N_in1")
+        (connect "223" "N_in0")))
+    (wire
+      (ids "209")
+      (seg "0" v
+        (pts 63 -48.5 63 -48.5)
+        (connect "215" "N_in1")
+        (connect "225" "N_in0")))
+    (wire
+      (ids "210")
+      (seg "1" h
+        (pts 1 -37.5 3 -37.5)
+        (connect "190" "N_in0")
+        (connect "187" "OUT_0")))
+    (wire
+      (ids "211")
+      (seg "1" h
+        (pts -1 -40.5 3 -40.5)
+        (connect "186" "N_in0")
+        (connect "232" "OUT_0")))
+    (wire
+      (ids "212")
+      (seg "1" h
+        (pts -1.5 -50.5 3 -50.5)
+        (connect "189" "N_in0")
+        (connect "233" "OUT_0")))
+    (wire
+      (ids "213")
+      (seg "0" v
+        (pts 3 -48.5 3 -48.5)
+        (connect "234" "OUT_0")
+        (connect "192" "N_in0"))))
+  (page 3
+    (gate "AE_DFF_LOW"
+      (uuid "88")
+      (at 25.5 -22.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "89")
+      (at 11 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_MUX_4x1"
+      (uuid "90")
+      (at 18 -20.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "4"))
+    (gate "HA_JUNC_2"
+      (uuid "91")
+      (at 33 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "92")
+      (at 30.5 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "HA_JUNC_2"
+      (uuid "93")
+      (at 33 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "94")
+      (at 11 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "95")
+      (at 11 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "96")
+      (at 33 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "97")
+      (at 33 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "98")
+      (at 14 -9.5)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "99")
+      (at 11 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "100")
+      (at 11 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "101")
+      (at 33 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_DFF_LOW"
+      (uuid "102")
+      (at 49.5 -22.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "103")
+      (at 35 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_MUX_4x1"
+      (uuid "104")
+      (at 42 -20.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "4"))
+    (gate "HA_JUNC_2"
+      (uuid "105")
+      (at 57 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "106")
+      (at 54.5 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "HA_JUNC_2"
+      (uuid "107")
+      (at 57 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "108")
+      (at 35 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "109")
+      (at 35 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "110")
+      (at 57 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "111")
+      (at 57 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "112")
+      (at 38 -9.5)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "113")
+      (at 35 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "114")
+      (at 35 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "115")
+      (at 57 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_DFF_LOW"
+      (uuid "116")
+      (at 73.5 -22.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "1")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "117")
+      (at 59 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_MUX_4x1"
+      (uuid "118")
+      (at 66 -20.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "4"))
+    (gate "HA_JUNC_2"
+      (uuid "119")
+      (at 81 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "120")
+      (at 78.5 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "HA_JUNC_2"
+      (uuid "121")
+      (at 81 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "122")
+      (at 59 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "123")
+      (at 59 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "124")
+      (at 81 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "125")
+      (at 81 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "126")
+      (at 62 -9.5)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "127")
+      (at 59 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "128")
+      (at 59 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "129")
+      (at 81 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_DFF_LOW"
+      (uuid "130")
+      (at 97.5 -22.5)
+      (angle 0)
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "131")
+      (at 83 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_MUX_4x1"
+      (uuid "132")
+      (at 90 -20.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "4"))
+    (gate "HA_JUNC_2"
+      (uuid "133")
+      (at 105 -29)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "134")
+      (at 102.5 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "HA_JUNC_2"
+      (uuid "135")
+      (at 105 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "136")
+      (at 83 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "137")
+      (at 83 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "138")
+      (at 105 -14)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "139")
+      (at 105 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "140")
+      (at 86 -9.5)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "141")
+      (at 83 -19.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "142")
+      (at 83 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "143")
+      (at 105 -23.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "CC_PULSE"
+      (uuid "145")
+      (at 5 -29)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.75,-0.75,0.75,0.75")
+      (gparam "PULSE_WIDTH" "1"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "147")
+      (at 1.5 -11)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "3"))
+    (gate "AA_TOGGLE"
+      (uuid "149")
+      (at 3.5 -19.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_TOGGLE"
+      (uuid "151")
+      (at 108.5 -23.5)
+      (angle 180)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "153")
+      (at 8 4)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "6"))
+    (gate "AA_LABEL"
+      (uuid "155")
+      (at 15.5 12)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Parallel Load Data")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "157")
+      (at -2.5 -2.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Control")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "159")
+      (at 4 -22)
+      (angle 0)
+      (gparam "LABEL_TEXT" "LSI")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "161")
+      (at 107.5 -26)
+      (angle 0)
+      (gparam "LABEL_TEXT" "RSI")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "165")
+      (at 60 10)
+      (angle 0)
+      (gparam "LABEL_TEXT" "4bit Register")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "167")
+      (at 54 7)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Hold, Sh-L, Sh-R,Load")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AE_DFF_LOW"
+      (uuid "322")
+      (at 54 -44.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "HA_JUNC_2"
+      (uuid "323")
+      (at 39.5 -51)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AE_MUX_4x1"
+      (uuid "324")
+      (at 46.5 -42.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "4"))
+    (gate "HA_JUNC_2"
+      (uuid "325")
+      (at 61.5 -51)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "326")
+      (at 59 -41.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "HA_JUNC_2"
+      (uuid "327")
+      (at 61.5 -41.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "328")
+      (at 39.5 -35)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "329")
+      (at 39.5 -36)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "330")
+      (at 61.5 -36)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "331")
+      (at 61.5 -35)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "332")
+      (at 42.5 -31.5)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "333")
+      (at 39.5 -41.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "334")
+      (at 39.5 -45.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "335")
+      (at 61.5 -45.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AA_LABEL"
+      (uuid "336")
+      (at 58 -32)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Basic Register Cell")
+      (gparam "TEXT_HEIGHT" "2"))
+    (wire
+      (ids "56")
+      (seg "1" h
+        (pts 21 -20.5 22.5 -20.5)
+        (connect "90" "OUT")
+        (connect "88" "IN_0")))
+    (wire
+      (ids "57")
+      (seg "0" v
+        (pts 21.5 -29 21.5 -23.5)
+        (cross -29 "1")
+        (cross -23.5 "2"))
+      (seg "1" h
+        (pts 12 -29 32 -29)
+        (connect "91" "N_in0")
+        (connect "89" "N_in1")
+        (cross 21.5 "0"))
+      (seg "2" h
+        (pts 21.5 -23.5 22.5 -23.5)
+        (connect "88" "clock")
+        (cross 21.5 "0")))
+    (wire
+      (ids "58")
+      (seg "1" h
+        (pts 15 -27 29 -27)
+        (cross 15 "4")
+        (cross 29 "5"))
+      (seg "4" v
+        (pts 15 -27 15 -23.5)
+        (connect "90" "IN_0")
+        (cross -27 "1")
+        (cross -23.5 "10"))
+      (seg "5" v
+        (pts 29 -27 29 -19.5)
+        (cross -27 "1")
+        (cross -19.5 "7"))
+      (seg "7" h
+        (pts 28.5 -19.5 29.5 -19.5)
+        (connect "92" "N_in0")
+        (cross 28.5 "9")
+        (cross 29 "5"))
+      (seg "9" v
+        (pts 28.5 -20.5 28.5 -19.5)
+        (connect "88" "OUT_0")
+        (cross -19.5 "7"))
+      (seg "10" h
+        (pts 12 -23.5 15 -23.5)
+        (connect "100" "N_in1")
+        (cross 15 "4")))
+    (wire
+      (ids "59")
+      (seg "1" h
+        (pts 31.5 -19.5 32 -19.5)
+        (connect "93" "N_in0")
+        (connect "92" "N_in1")))
+    (wire
+      (ids "60")
+      (seg "0" v
+        (pts 18 -15.5 18 -13)
+        (connect "90" "SEL_1")
+        (cross -13 "1"))
+      (seg "1" h
+        (pts 12 -13 32 -13)
+        (connect "97" "N_in0")
+        (connect "94" "N_in1")
+        (cross 18 "0")))
+    (wire
+      (ids "61")
+      (seg "0" v
+        (pts 19 -15.5 19 -14)
+        (connect "90" "SEL_0")
+        (cross -14 "1"))
+      (seg "1" h
+        (pts 12 -14 32 -14)
+        (connect "96" "N_in0")
+        (connect "95" "N_in1")
+        (cross 19 "0")))
+    (wire
+      (ids "62")
+      (seg "0" v
+        (pts 14 -17.5 14 -10.5)
+        (connect "98" "N_in0")
+        (cross -17.5 "1"))
+      (seg "1" h
+        (pts 14 -17.5 15 -17.5)
+        (connect "90" "IN_3")
+        (cross 14 "0")))
+    (wire
+      (ids "63")
+      (seg "1" h
+        (pts 12 -19.5 15 -19.5)
+        (connect "99" "N_in1")
+        (connect "90" "IN_2")))
+    (wire
+      (ids "64")
+      (seg "0" v
+        (pts 32 -28 32 -23.5)
+        (connect "101" "N_in0")
+        (cross -28 "1"))
+      (seg "1" h
+        (pts 14 -28 32 -28)
+        (cross 14 "3")
+        (cross 32 "0"))
+      (seg "3" v
+        (pts 14 -28 14 -21.5)
+        (cross -28 "1")
+        (cross -21.5 "4"))
+      (seg "4" h
+        (pts 14 -21.5 15 -21.5)
+        (connect "90" "IN_1")
+        (cross 14 "3")))
+    (wire
+      (ids "65")
+      (seg "1" h
+        (pts 45 -20.5 46.5 -20.5)
+        (connect "104" "OUT")
+        (connect "102" "IN_0")))
+    (wire
+      (ids "66")
+      (seg "0" v
+        (pts 45.5 -29 45.5 -23.5)
+        (cross -29 "1")
+        (cross -23.5 "2"))
+      (seg "1" h
+        (pts 36 -29 56 -29)
+        (connect "105" "N_in0")
+        (connect "103" "N_in1")
+        (cross 45.5 "0"))
+      (seg "2" h
+        (pts 45.5 -23.5 46.5 -23.5)
+        (connect "102" "clock")
+        (cross 45.5 "0")))
+    (wire
+      (ids "67")
+      (seg "1" h
+        (pts 39 -27 53 -27)
+        (cross 39 "4")
+        (cross 53 "5"))
+      (seg "4" v
+        (pts 39 -27 39 -23.5)
+        (connect "104" "IN_0")
+        (cross -27 "1")
+        (cross -23.5 "10"))
+      (seg "5" v
+        (pts 53 -27 53 -19.5)
+        (cross -27 "1")
+        (cross -19.5 "7"))
+      (seg "7" h
+        (pts 52.5 -19.5 53.5 -19.5)
+        (connect "106" "N_in0")
+        (cross 52.5 "9")
+        (cross 53 "5"))
+      (seg "9" v
+        (pts 52.5 -20.5 52.5 -19.5)
+        (connect "102" "OUT_0")
+        (cross -19.5 "7"))
+      (seg "10" h
+        (pts 36 -23.5 39 -23.5)
+        (connect "114" "N_in1")
+        (cross 39 "4")))
+    (wire
+      (ids "68")
+      (seg "1" h
+        (pts 55.5 -19.5 56 -19.5)
+        (connect "107" "N_in0")
+        (connect "106" "N_in1")))
+    (wire
+      (ids "69")
+      (seg "0" v
+        (pts 42 -15.5 42 -13)
+        (connect "104" "SEL_1")
+        (cross -13 "1"))
+      (seg "1" h
+        (pts 36 -13 56 -13)
+        (connect "111" "N_in0")
+        (connect "108" "N_in1")
+        (cross 42 "0")))
+    (wire
+      (ids "70")
+      (seg "0" v
+        (pts 43 -15.5 43 -14)
+        (connect "104" "SEL_0")
+        (cross -14 "1"))
+      (seg "1" h
+        (pts 36 -14 56 -14)
+        (connect "110" "N_in0")
+        (connect "109" "N_in1")
+        (cross 43 "0")))
+    (wire
+      (ids "71")
+      (seg "0" v
+        (pts 38 -17.5 38 -10.5)
+        (connect "112" "N_in0")
+        (cross -17.5 "1"))
+      (seg "1" h
+        (pts 38 -17.5 39 -17.5)
+        (connect "104" "IN_3")
+        (cross 38 "0")))
+    (wire
+      (ids "72")
+      (seg "1" h
+        (pts 36 -19.5 39 -19.5)
+        (connect "113" "N_in1")
+        (connect "104" "IN_2")))
+    (wire
+      (ids "73")
+      (seg "0" v
+        (pts 56 -28 56 -23.5)
+        (connect "115" "N_in0")
+        (cross -28 "1"))
+      (seg "1" h
+        (pts 38 -28 56 -28)
+        (cross 38 "3")
+        (cross 56 "0"))
+      (seg "3" v
+        (pts 38 -28 38 -21.5)
+        (cross -28 "1")
+        (cross -21.5 "4"))
+      (seg "4" h
+        (pts 38 -21.5 39 -21.5)
+        (connect "104" "IN_1")
+        (cross 38 "3")))
+    (wire
+      (ids "74")
+      (seg "0" v
+        (pts 34 -29 34 -29)
+        (connect "91" "N_in1")
+        (connect "103" "N_in0")))
+    (wire
+      (ids "75")
+      (seg "0" v
+        (pts 34 -19.5 34 -19.5)
+        (connect "93" "N_in1")
+        (connect "113" "N_in0")))
+    (wire
+      (ids "76")
+      (seg "0" v
+        (pts 34 -14 34 -14)
+        (connect "96" "N_in1")
+        (connect "109" "N_in0")))
+    (wire
+      (ids "77")
+      (seg "0" v
+        (pts 34 -13 34 -13)
+        (connect "97" "N_in1")
+        (connect "108" "N_in0")))
+    (wire
+      (ids "78")
+      (seg "0" v
+        (pts 34 -23.5 34 -23.5)
+        (connect "101" "N_in1")
+        (connect "114" "N_in0")))
+    (wire
+      (ids "79")
+      (seg "1" h
+        (pts 69 -20.5 70.5 -20.5)
+        (connect "118" "OUT")
+        (connect "116" "IN_0")))
+    (wire
+      (ids "80")
+      (seg "0" v
+        (pts 69.5 -29 69.5 -23.5)
+        (cross -29 "1")
+        (cross -23.5 "2"))
+      (seg "1" h
+        (pts 60 -29 80 -29)
+        (connect "119" "N_in0")
+        (connect "117" "N_in1")
+        (cross 69.5 "0"))
+      (seg "2" h
+        (pts 69.5 -23.5 70.5 -23.5)
+        (connect "116" "clock")
+        (cross 69.5 "0")))
+    (wire
+      (ids "81")
+      (seg "1" h
+        (pts 63 -27 77 -27)
+        (cross 63 "4")
+        (cross 77 "5"))
+      (seg "4" v
+        (pts 63 -27 63 -23.5)
+        (connect "118" "IN_0")
+        (cross -27 "1")
+        (cross -23.5 "10"))
+      (seg "5" v
+        (pts 77 -27 77 -19.5)
+        (cross -27 "1")
+        (cross -19.5 "7"))
+      (seg "7" h
+        (pts 76.5 -19.5 77.5 -19.5)
+        (connect "120" "N_in0")
+        (cross 76.5 "9")
+        (cross 77 "5"))
+      (seg "9" v
+        (pts 76.5 -20.5 76.5 -19.5)
+        (connect "116" "OUT_0")
+        (cross -19.5 "7"))
+      (seg "10" h
+        (pts 60 -23.5 63 -23.5)
+        (connect "128" "N_in1")
+        (cross 63 "4")))
+    (wire
+      (ids "82")
+      (seg "1" h
+        (pts 79.5 -19.5 80 -19.5)
+        (connect "121" "N_in0")
+        (connect "120" "N_in1")))
+    (wire
+      (ids "83")
+      (seg "0" v
+        (pts 66 -15.5 66 -13)
+        (connect "118" "SEL_1")
+        (cross -13 "1"))
+      (seg "1" h
+        (pts 60 -13 80 -13)
+        (connect "125" "N_in0")
+        (connect "122" "N_in1")
+        (cross 66 "0")))
+    (wire
+      (ids "84")
+      (seg "0" v
+        (pts 67 -15.5 67 -14)
+        (connect "118" "SEL_0")
+        (cross -14 "1"))
+      (seg "1" h
+        (pts 60 -14 80 -14)
+        (connect "124" "N_in0")
+        (connect "123" "N_in1")
+        (cross 67 "0")))
+    (wire
+      (ids "85")
+      (seg "0" v
+        (pts 62 -17.5 62 -10.5)
+        (connect "126" "N_in0")
+        (cross -17.5 "1"))
+      (seg "1" h
+        (pts 62 -17.5 63 -17.5)
+        (connect "118" "IN_3")
+        (cross 62 "0")))
+    (wire
+      (ids "86")
+      (seg "1" h
+        (pts 60 -19.5 63 -19.5)
+        (connect "127" "N_in1")
+        (connect "118" "IN_2")))
+    (wire
+      (ids "87")
+      (seg "0" v
+        (pts 80 -28 80 -23.5)
+        (connect "129" "N_in0")
+        (cross -28 "1"))
+      (seg "1" h
+        (pts 62 -28 80 -28)
+        (cross 62 "3")
+        (cross 80 "0"))
+      (seg "3" v
+        (pts 62 -28 62 -21.5)
+        (cross -28 "1")
+        (cross -21.5 "4"))
+      (seg "4" h
+        (pts 62 -21.5 63 -21.5)
+        (connect "118" "IN_1")
+        (cross 62 "3")))
+    (wire
+      (ids "88")
+      (seg "0" v
+        (pts 58 -29 58 -29)
+        (connect "105" "N_in1")
+        (connect "117" "N_in0")))
+    (wire
+      (ids "89")
+      (seg "0" v
+        (pts 58 -19.5 58 -19.5)
+        (connect "107" "N_in1")
+        (connect "127" "N_in0")))
+    (wire
+      (ids "90")
+      (seg "0" v
+        (pts 58 -14 58 -14)
+        (connect "110" "N_in1")
+        (connect "123" "N_in0")))
+    (wire
+      (ids "91")
+      (seg "0" v
+        (pts 58 -13 58 -13)
+        (connect "111" "N_in1")
+        (connect "122" "N_in0")))
+    (wire
+      (ids "92")
+      (seg "0" v
+        (pts 58 -23.5 58 -23.5)
+        (connect "115" "N_in1")
+        (connect "128" "N_in0")))
+    (wire
+      (ids "93")
+      (seg "1" h
+        (pts 93 -20.5 94.5 -20.5)
+        (connect "132" "OUT")
+        (connect "130" "IN_0")))
+    (wire
+      (ids "94")
+      (seg "0" v
+        (pts 93.5 -29 93.5 -23.5)
+        (cross -29 "1")
+        (cross -23.5 "2"))
+      (seg "1" h
+        (pts 84 -29 104 -29)
+        (connect "133" "N_in0")
+        (connect "131" "N_in1")
+        (cross 93.5 "0"))
+      (seg "2" h
+        (pts 93.5 -23.5 94.5 -23.5)
+        (connect "130" "clock")
+        (cross 93.5 "0")))
+    (wire
+      (ids "95")
+      (seg "1" h
+        (pts 87 -27 101 -27)
+        (cross 87 "4")
+        (cross 101 "5"))
+      (seg "4" v
+        (pts 87 -27 87 -23.5)
+        (connect "132" "IN_0")
+        (cross -27 "1")
+        (cross -23.5 "10"))
+      (seg "5" v
+        (pts 101 -27 101 -19.5)
+        (cross -27 "1")
+        (cross -19.5 "7"))
+      (seg "7" h
+        (pts 100.5 -19.5 101.5 -19.5)
+        (connect "134" "N_in0")
+        (cross 100.5 "9")
+        (cross 101 "5"))
+      (seg "9" v
+        (pts 100.5 -20.5 100.5 -19.5)
+        (connect "130" "OUT_0")
+        (cross -19.5 "7"))
+      (seg "10" h
+        (pts 84 -23.5 87 -23.5)
+        (connect "142" "N_in1")
+        (cross 87 "4")))
+    (wire
+      (ids "96")
+      (seg "1" h
+        (pts 103.5 -19.5 104 -19.5)
+        (connect "135" "N_in0")
+        (connect "134" "N_in1")))
+    (wire
+      (ids "97")
+      (seg "0" v
+        (pts 90 -15.5 90 -13)
+        (connect "132" "SEL_1")
+        (cross -13 "1"))
+      (seg "1" h
+        (pts 84 -13 104 -13)
+        (connect "139" "N_in0")
+        (connect "136" "N_in1")
+        (cross 90 "0")))
+    (wire
+      (ids "98")
+      (seg "0" v
+        (pts 91 -15.5 91 -14)
+        (connect "132" "SEL_0")
+        (cross -14 "1"))
+      (seg "1" h
+        (pts 84 -14 104 -14)
+        (connect "138" "N_in0")
+        (connect "137" "N_in1")
+        (cross 91 "0")))
+    (wire
+      (ids "99")
+      (seg "0" v
+        (pts 86 -17.5 86 -10.5)
+        (connect "140" "N_in0")
+        (cross -17.5 "1"))
+      (seg "1" h
+        (pts 86 -17.5 87 -17.5)
+        (connect "132" "IN_3")
+        (cross 86 "0")))
+    (wire
+      (ids "100")
+      (seg "1" h
+        (pts 84 -19.5 87 -19.5)
+        (connect "141" "N_in1")
+        (connect "132" "IN_2")))
+    (wire
+      (ids "101")
+      (seg "0" v
+        (pts 104 -28 104 -23.5)
+        (connect "143" "N_in0")
+        (cross -28 "1"))
+      (seg "1" h
+        (pts 86 -28 104 -28)
+        (cross 86 "3")
+        (cross 104 "0"))
+      (seg "3" v
+        (pts 86 -28 86 -21.5)
+        (cross -28 "1")
+        (cross -21.5 "4"))
+      (seg "4" h
+        (pts 86 -21.5 87 -21.5)
+        (connect "132" "IN_1")
+        (cross 86 "3")))
+    (wire
+      (ids "102")
+      (seg "0" v
+        (pts 82 -29 82 -29)
+        (connect "119" "N_in1")
+        (connect "131" "N_in0")))
+    (wire
+      (ids "103")
+      (seg "0" v
+        (pts 82 -19.5 82 -19.5)
+        (connect "121" "N_in1")
+        (connect "141" "N_in0")))
+    (wire
+      (ids "104")
+      (seg "0" v
+        (pts 82 -14 82 -14)
+        (connect "124" "N_in1")
+        (connect "137" "N_in0")))
+    (wire
+      (ids "105")
+      (seg "0" v
+        (pts 82 -13 82 -13)
+        (connect "125" "N_in1")
+        (connect "136" "N_in0")))
+    (wire
+      (ids "106")
+      (seg "0" v
+        (pts 82 -23.5 82 -23.5)
+        (connect "129" "N_in1")
+        (connect "142" "N_in0")))
+    (wire
+      (ids "107")
+      (seg "1" h
+        (pts 7 -29 10 -29)
+        (connect "89" "N_in0")
+        (connect "145" "OUT_0")))
+    (wire
+      (ids "108")
+      (seg "1" h
+        (pts 6.5 -14 10 -14)
+        (connect "147" "OUT_0")
+        (connect "95" "N_in0")))
+    (wire
+      (ids "109")
+      (seg "0" v
+        (pts 8 -13 8 -12)
+        (cross -13 "2")
+        (cross -12 "1"))
+      (seg "1" h
+        (pts 6.5 -12 8 -12)
+        (connect "147" "OUT_1")
+        (cross 8 "0"))
+      (seg "2" h
+        (pts 8 -13 10 -13)
+        (connect "94" "N_in0")
+        (cross 8 "0")))
+    (wire
+      (ids "110")
+      (seg "1" h
+        (pts 5.5 -19.5 10 -19.5)
+        (connect "99" "N_in0")
+        (connect "149" "OUT_0")))
+    (wire
+      (ids "111")
+      (seg "1" h
+        (pts 106 -23.5 106.5 -23.5)
+        (connect "143" "N_in1")
+        (connect "151" "OUT_0")))
+    (wire
+      (ids "112")
+      (seg "0" v
+        (pts 14 -8.5 14 7)
+        (connect "98" "N_in1")
+        (cross 7 "1"))
+      (seg "1" h
+        (pts 13 7 14 7)
+        (connect "153" "OUT_3")
+        (cross 14 "0")))
+    (wire
+      (ids "113")
+      (seg "0" v
+        (pts 38 -8.5 38 5)
+        (connect "112" "N_in1")
+        (cross 5 "1"))
+      (seg "1" h
+        (pts 13 5 38 5)
+        (connect "153" "OUT_2")
+        (cross 38 "0")))
+    (wire
+      (ids "114")
+      (seg "0" v
+        (pts 62 -8.5 62 3)
+        (connect "126" "N_in1")
+        (cross 3 "1"))
+      (seg "1" h
+        (pts 13 3 62 3)
+        (connect "153" "OUT_1")
+        (cross 62 "0")))
+    (wire
+      (ids "115")
+      (seg "0" v
+        (pts 86 -8.5 86 1)
+        (connect "140" "N_in1")
+        (cross 1 "1"))
+      (seg "1" h
+        (pts 13 1 86 1)
+        (connect "153" "OUT_0")
+        (cross 86 "0")))
+    (wire
+      (ids "276")
+      (seg "1" h
+        (pts 49.5 -42.5 51 -42.5)
+        (connect "324" "OUT")
+        (connect "322" "IN_0")))
+    (wire
+      (ids "277")
+      (seg "0" v
+        (pts 50 -51 50 -45.5)
+        (cross -51 "1")
+        (cross -45.5 "2"))
+      (seg "1" h
+        (pts 40.5 -51 60.5 -51)
+        (connect "323" "N_in1")
+        (connect "325" "N_in0")
+        (cross 50 "0"))
+      (seg "2" h
+        (pts 50 -45.5 51 -45.5)
+        (connect "322" "clock")
+        (cross 50 "0")))
+    (wire
+      (ids "278")
+      (seg "1" h
+        (pts 43.5 -49 57.5 -49)
+        (cross 43.5 "4")
+        (cross 57.5 "5"))
+      (seg "4" v
+        (pts 43.5 -49 43.5 -45.5)
+        (connect "324" "IN_0")
+        (cross -49 "1")
+        (cross -45.5 "10"))
+      (seg "5" v
+        (pts 57.5 -49 57.5 -41.5)
+        (cross -49 "1")
+        (cross -41.5 "7"))
+      (seg "7" h
+        (pts 57 -41.5 58 -41.5)
+        (connect "326" "N_in0")
+        (cross 57 "9")
+        (cross 57.5 "5"))
+      (seg "9" v
+        (pts 57 -42.5 57 -41.5)
+        (connect "322" "OUT_0")
+        (cross -41.5 "7"))
+      (seg "10" h
+        (pts 40.5 -45.5 43.5 -45.5)
+        (connect "334" "N_in1")
+        (cross 43.5 "4")))
+    (wire
+      (ids "279")
+      (seg "1" h
+        (pts 60 -41.5 60.5 -41.5)
+        (connect "326" "N_in1")
+        (connect "327" "N_in0")))
+    (wire
+      (ids "280")
+      (seg "0" v
+        (pts 46.5 -37.5 46.5 -35)
+        (connect "324" "SEL_1")
+        (cross -35 "1"))
+      (seg "1" h
+        (pts 40.5 -35 60.5 -35)
+        (connect "328" "N_in1")
+        (connect "331" "N_in0")
+        (cross 46.5 "0")))
+    (wire
+      (ids "281")
+      (seg "0" v
+        (pts 47.5 -37.5 47.5 -36)
+        (connect "324" "SEL_0")
+        (cross -36 "1"))
+      (seg "1" h
+        (pts 40.5 -36 60.5 -36)
+        (connect "329" "N_in1")
+        (connect "330" "N_in0")
+        (cross 47.5 "0")))
+    (wire
+      (ids "282")
+      (seg "0" v
+        (pts 42.5 -39.5 42.5 -32.5)
+        (connect "332" "N_in0")
+        (cross -39.5 "1"))
+      (seg "1" h
+        (pts 42.5 -39.5 43.5 -39.5)
+        (connect "324" "IN_3")
+        (cross 42.5 "0")))
+    (wire
+      (ids "283")
+      (seg "1" h
+        (pts 40.5 -41.5 43.5 -41.5)
+        (connect "333" "N_in1")
+        (connect "324" "IN_2")))
+    (wire
+      (ids "284")
+      (seg "0" v
+        (pts 60.5 -50 60.5 -45.5)
+        (connect "335" "N_in0")
+        (cross -50 "1"))
+      (seg "1" h
+        (pts 42.5 -50 60.5 -50)
+        (cross 42.5 "3")
+        (cross 60.5 "0"))
+      (seg "3" v
+        (pts 42.5 -50 42.5 -43.5)
+        (cross -50 "1")
+        (cross -43.5 "4"))
+      (seg "4" h
+        (pts 42.5 -43.5 43.5 -43.5)
+        (connect "324" "IN_1")
+        (cross 42.5 "3"))))
+  (page 4
+    (gate "FF_GND"
+      (uuid "8")
+      (at -76.5 5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "FF_GND"
+      (uuid "10")
+      (at -40 5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "BA_SHIFT_REGISTER_4"
+      (uuid "337")
+      (at -33 6)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-1.3,0.8,1.3")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "GE_LED_DISPLAY_4BIT"
+      (uuid "338")
+      (at -27.5 -3)
+      (angle 0)
+      (gparam "VALUE_BOX" "-1.9,-2.9,1.9,3.9")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_LOAD" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "BA_SHIFT_REGISTER_4"
+      (uuid "339")
+      (at -66.5 6)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-1.3,0.8,1.3")
+      (lparam "CURRENT_VALUE" "5")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "GE_LED_DISPLAY_4BIT"
+      (uuid "340")
+      (at -60.5 -3)
+      (angle 0)
+      (gparam "VALUE_BOX" "-1.9,-2.9,1.9,3.9")
+      (lparam "CURRENT_VALUE" "5")
+      (lparam "INPUT_BITS" "4")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_LOAD" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "AA_TOGGLE"
+      (uuid "341")
+      (at -27 11.5)
+      (angle 270)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "342")
+      (at -41 19)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "5"))
+    (gate "CC_PULSE"
+      (uuid "343")
+      (at -78 1.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.75,-0.75,0.75,0.75")
+      (gparam "PULSE_WIDTH" "1"))
+    (gate "EE_VDD"
+      (uuid "344")
+      (at -55.5 6)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "FF_GND"
+      (uuid "345")
+      (at -60 2.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "EE_VDD"
+      (uuid "346")
+      (at -22 6.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "FF_GND"
+      (uuid "347")
+      (at -23.5 6.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "348")
+      (at -23 14.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Load/Shift")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "349")
+      (at -62 -9.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Parrallel to Serial Transfer")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "350")
+      (at -64 -13.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Reciever")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "351")
+      (at -25.5 -9)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Sender")
+      (gparam "TEXT_HEIGHT" "2"))
+    (wire
+      (ids "1")
+      (seg "1" h
+        (pts -76.5 6 -71.5 6)
+        (connect "8" "OUT_0")
+        (connect "339" "clear")))
+    (wire
+      (ids "3")
+      (seg "1" h
+        (pts -40 6 -38 6)
+        (connect "10" "OUT_0")
+        (connect "337" "clear")))
+    (wire
+      (ids "285")
+      (seg "1" h
+        (pts -76 1.5 -38 1.5)
+        (connect "343" "OUT_0")
+        (cross -75 "6")
+        (cross -38 "9"))
+      (seg "6" v
+        (pts -75 1.5 -75 5)
+        (cross 1.5 "1")
+        (cross 5 "10"))
+      (seg "9" v
+        (pts -38 1.5 -38 5)
+        (connect "337" "clock")
+        (cross 1.5 "1"))
+      (seg "10" h
+        (pts -75 5 -71.5 5)
+        (connect "339" "clock")
+        (cross -75 "6")))
+    (wire
+      (ids "286")
+      (seg "0" v
+        (pts -34.5 -1 -34.5 2.5)
+        (connect "337" "OUT_3")
+        (cross -1 "1"))
+      (seg "1" h
+        (pts -34.5 -1 -30.5 -1)
+        (connect "338" "IN_3")
+        (cross -34.5 "0")))
+    (wire
+      (ids "287")
+      (seg "0" v
+        (pts -33.5 -2 -33.5 2.5)
+        (connect "337" "OUT_2")
+        (cross -2 "1"))
+      (seg "1" h
+        (pts -33.5 -2 -30.5 -2)
+        (connect "338" "IN_2")
+        (cross -33.5 "0")))
+    (wire
+      (ids "288")
+      (seg "0" v
+        (pts -32.5 -3 -32.5 2.5)
+        (connect "337" "OUT_1")
+        (cross -3 "1"))
+      (seg "1" h
+        (pts -32.5 -3 -30.5 -3)
+        (connect "338" "IN_1")
+        (cross -32.5 "0")))
+    (wire
+      (ids "289")
+      (seg "0" v
+        (pts -31.5 -4 -31.5 2.5)
+        (connect "337" "OUT_0")
+        (cross -4 "1"))
+      (seg "1" h
+        (pts -31.5 -4 -30.5 -4)
+        (connect "338" "IN_0")
+        (cross -31.5 "0")))
+    (wire
+      (ids "290")
+      (seg "0" v
+        (pts -68 -1 -68 2.5)
+        (connect "339" "OUT_3")
+        (cross -1 "1"))
+      (seg "1" h
+        (pts -68 -1 -63.5 -1)
+        (connect "340" "IN_3")
+        (cross -68 "0")))
+    (wire
+      (ids "291")
+      (seg "0" v
+        (pts -67 -2 -67 2.5)
+        (connect "339" "OUT_2")
+        (cross -2 "1"))
+      (seg "1" h
+        (pts -67 -2 -63.5 -2)
+        (connect "340" "IN_2")
+        (cross -67 "0")))
+    (wire
+      (ids "292")
+      (seg "0" v
+        (pts -66 -3 -66 2.5)
+        (connect "339" "OUT_1")
+        (cross -3 "1"))
+      (seg "1" h
+        (pts -66 -3 -63.5 -3)
+        (connect "340" "IN_1")
+        (cross -66 "0")))
+    (wire
+      (ids "293")
+      (seg "0" v
+        (pts -65 -4 -65 2.5)
+        (connect "339" "OUT_0")
+        (cross -4 "1"))
+      (seg "1" h
+        (pts -65 -4 -63.5 -4)
+        (connect "340" "IN_0")
+        (cross -65 "0")))
+    (wire
+      (ids "294")
+      (seg "1" h
+        (pts -61.5 7.5 -38 7.5)
+        (connect "339" "carry_in")
+        (connect "337" "carry_out")))
+    (wire
+      (ids "295")
+      (seg "0" v
+        (pts -27 5 -27 9.5)
+        (connect "341" "OUT_0")
+        (cross 5 "1"))
+      (seg "1" h
+        (pts -28 5 -27 5)
+        (connect "337" "load")
+        (cross -27 "0")))
+    (wire
+      (ids "296")
+      (seg "0" v
+        (pts -34.5 9.5 -34.5 22)
+        (connect "337" "IN_3")
+        (cross 22 "1"))
+      (seg "1" h
+        (pts -36 22 -34.5 22)
+        (connect "342" "OUT_3")
+        (cross -34.5 "0")))
+    (wire
+      (ids "297")
+      (seg "0" v
+        (pts -33.5 9.5 -33.5 20)
+        (connect "337" "IN_2")
+        (cross 20 "1"))
+      (seg "1" h
+        (pts -36 20 -33.5 20)
+        (connect "342" "OUT_2")
+        (cross -33.5 "0")))
+    (wire
+      (ids "298")
+      (seg "0" v
+        (pts -32.5 9.5 -32.5 18)
+        (connect "337" "IN_1")
+        (cross 18 "1"))
+      (seg "1" h
+        (pts -36 18 -32.5 18)
+        (connect "342" "OUT_1")
+        (cross -32.5 "0")))
+    (wire
+      (ids "299")
+      (seg "0" v
+        (pts -31.5 9.5 -31.5 16)
+        (connect "337" "IN_0")
+        (cross 16 "1"))
+      (seg "1" h
+        (pts -36 16 -31.5 16)
+        (connect "342" "OUT_0")
+        (cross -31.5 "0")))
+    (wire
+      (ids "300")
+      (seg "0" v
+        (pts -55.5 4 -55.5 5)
+        (connect "344" "OUT_0")
+        (cross 4 "1"))
+      (seg "1" h
+        (pts -61.5 4 -55.5 4)
+        (connect "339" "shift_left")
+        (cross -59 "2")
+        (cross -55.5 "0"))
+      (seg "2" v
+        (pts -59 4 -59 6)
+        (cross 4 "1")
+        (cross 6 "3"))
+      (seg "3" h
+        (pts -61.5 6 -59 6)
+        (connect "339" "shift_enable")
+        (cross -59 "2")))
+    (wire
+      (ids "301")
+      (seg "0" v
+        (pts -60 3.5 -60 5)
+        (connect "345" "OUT_0")
+        (cross 5 "1"))
+      (seg "1" h
+        (pts -61.5 5 -60 5)
+        (connect "339" "load")
+        (cross -60 "0")))
+    (wire
+      (ids "302")
+      (seg "0" v
+        (pts -22 4 -22 5.5)
+        (connect "346" "OUT_0")
+        (cross 4 "1"))
+      (seg "1" h
+        (pts -28 4 -22 4)
+        (connect "337" "shift_left")
+        (cross -25.5 "2")
+        (cross -22 "0"))
+      (seg "2" v
+        (pts -25.5 4 -25.5 6)
+        (cross 4 "1")
+        (cross 6 "3"))
+      (seg "3" h
+        (pts -28 6 -25.5 6)
+        (connect "337" "shift_enable")
+        (cross -25.5 "2")))
+    (wire
+      (ids "303")
+      (seg "1" h
+        (pts -28 7.5 -23.5 7.5)
+        (connect "347" "OUT_0")
+        (connect "337" "carry_in"))))
+  (page 5
+    (gate "AA_REGISTER4"
+      (uuid "22")
+      (at 97.5 -31.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-0.8,0.8,1.8")
+      (lparam "CURRENT_VALUE" "12")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "AE_FULLADDER_4BIT"
+      (uuid "26")
+      (at 108.5 -41.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "4"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "34")
+      (at 104 -17.5)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "4"))
+    (gate "AA_TOGGLE"
+      (uuid "36")
+      (at 92 -24)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_TOGGLE"
+      (uuid "40")
+      (at 98.5 -39)
+      (angle 90)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "CC_PULSE"
+      (uuid "42")
+      (at 96.5 -39)
+      (angle 90)
+      (gparam "CLICK_BOX" "-0.75,-0.75,0.75,0.75")
+      (gparam "PULSE_WIDTH" "1"))
+    (gate "AA_LABEL"
+      (uuid "44")
+      (at 87 -17)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Problem 12.1")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "45")
+      (at 79 -30.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Accumulator")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "46")
+      (at 109 -46.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "4 bit Full Adder")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_LABEL"
+      (uuid "48")
+      (at 87 -24)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Add")
+      (gparam "TEXT_HEIGHT" "2"))
+    (wire
+      (ids "8")
+      (seg "0" v
+        (pts 103.5 -37.5 103.5 -29.5)
+        (connect "26" "IN_3")
+        (cross -29.5 "1"))
+      (seg "1" h
+        (pts 101.5 -29.5 103.5 -29.5)
+        (connect "22" "OUT_3")
+        (cross 103.5 "0")))
+    (wire
+      (ids "9")
+      (seg "0" v
+        (pts 104.5 -37.5 104.5 -30.5)
+        (connect "26" "IN_2")
+        (cross -30.5 "1"))
+      (seg "1" h
+        (pts 101.5 -30.5 104.5 -30.5)
+        (connect "22" "OUT_2")
+        (cross 104.5 "0")))
+    (wire
+      (ids "10")
+      (seg "0" v
+        (pts 105.5 -37.5 105.5 -31.5)
+        (connect "26" "IN_1")
+        (cross -31.5 "1"))
+      (seg "1" h
+        (pts 101.5 -31.5 105.5 -31.5)
+        (connect "22" "OUT_1")
+        (cross 105.5 "0")))
+    (wire
+      (ids "11")
+      (seg "0" v
+        (pts 106.5 -37.5 106.5 -32.5)
+        (connect "26" "IN_0")
+        (cross -32.5 "1"))
+      (seg "1" h
+        (pts 101.5 -32.5 106.5 -32.5)
+        (connect "22" "OUT_0")
+        (cross 106.5 "0")))
+    (wire
+      (ids "12")
+      (seg "0" v
+        (pts 89.5 -48 89.5 -29.5)
+        (cross -48 "2")
+        (cross -29.5 "1"))
+      (seg "1" h
+        (pts 89.5 -29.5 93.5 -29.5)
+        (connect "22" "IN_3")
+        (cross 89.5 "0"))
+      (seg "2" h
+        (pts 89.5 -48 107 -48)
+        (cross 89.5 "0")
+        (cross 107 "3"))
+      (seg "3" v
+        (pts 107 -48 107 -45.5)
+        (connect "26" "OUT_3")
+        (cross -48 "2")))
+    (wire
+      (ids "13")
+      (seg "0" v
+        (pts 91 -49 91 -30.5)
+        (cross -49 "2")
+        (cross -30.5 "1"))
+      (seg "1" h
+        (pts 91 -30.5 93.5 -30.5)
+        (connect "22" "IN_2")
+        (cross 91 "0"))
+      (seg "2" h
+        (pts 91 -49 108 -49)
+        (cross 91 "0")
+        (cross 108 "3"))
+      (seg "3" v
+        (pts 108 -49 108 -45.5)
+        (connect "26" "OUT_2")
+        (cross -49 "2")))
+    (wire
+      (ids "14")
+      (seg "0" v
+        (pts 92 -50 92 -31.5)
+        (cross -50 "2")
+        (cross -31.5 "1"))
+      (seg "1" h
+        (pts 92 -31.5 93.5 -31.5)
+        (connect "22" "IN_1")
+        (cross 92 "0"))
+      (seg "2" h
+        (pts 92 -50 109 -50)
+        (cross 92 "0")
+        (cross 109 "3"))
+      (seg "3" v
+        (pts 109 -50 109 -45.5)
+        (connect "26" "OUT_1")
+        (cross -50 "2")))
+    (wire
+      (ids "15")
+      (seg "0" v
+        (pts 93 -51.5 93 -32.5)
+        (cross -51.5 "2")
+        (cross -32.5 "1"))
+      (seg "1" h
+        (pts 93 -32.5 93.5 -32.5)
+        (connect "22" "IN_0")
+        (cross 93 "0"))
+      (seg "2" h
+        (pts 93 -51.5 110 -51.5)
+        (cross 93 "0")
+        (cross 110 "3"))
+      (seg "3" v
+        (pts 110 -51.5 110 -45.5)
+        (connect "26" "OUT_0")
+        (cross -51.5 "2")))
+    (wire
+      (ids "20")
+      (seg "0" v
+        (pts 113.5 -37.5 113.5 -20.5)
+        (connect "26" "IN_B_0")
+        (cross -20.5 "1"))
+      (seg "1" h
+        (pts 109 -20.5 113.5 -20.5)
+        (connect "34" "OUT_0")
+        (cross 113.5 "0")))
+    (wire
+      (ids "21")
+      (seg "0" v
+        (pts 112.5 -37.5 112.5 -18.5)
+        (connect "26" "IN_B_1")
+        (cross -18.5 "1"))
+      (seg "1" h
+        (pts 109 -18.5 112.5 -18.5)
+        (connect "34" "OUT_1")
+        (cross 112.5 "0")))
+    (wire
+      (ids "22")
+      (seg "0" v
+        (pts 111.5 -37.5 111.5 -16.5)
+        (connect "26" "IN_B_2")
+        (cross -16.5 "1"))
+      (seg "1" h
+        (pts 109 -16.5 111.5 -16.5)
+        (connect "34" "OUT_2")
+        (cross 111.5 "0")))
+    (wire
+      (ids "23")
+      (seg "0" v
+        (pts 110.5 -37.5 110.5 -14.5)
+        (connect "26" "IN_B_3")
+        (cross -14.5 "1"))
+      (seg "1" h
+        (pts 109 -14.5 110.5 -14.5)
+        (connect "34" "OUT_3")
+        (cross 110.5 "0")))
+    (wire
+      (ids "24")
+      (seg "0" v
+        (pts 96.5 -26.5 96.5 -24)
+        (connect "22" "load")
+        (cross -24 "2"))
+      (seg "2" h
+        (pts 94 -24 96.5 -24)
+        (connect "36" "OUT_0")
+        (cross 96.5 "0")))
+    (wire
+      (ids "26")
+      (seg "0" v
+        (pts 98.5 -37 98.5 -35.5)
+        (connect "22" "clear")
+        (connect "40" "OUT_0")))
+    (wire
+      (ids "27")
+      (seg "0" v
+        (pts 96.5 -37 96.5 -35.5)
+        (connect "22" "clock")
+        (connect "42" "OUT_0"))))
+  (page 6
+    (gate "AE_DFF_LOW"
+      (uuid "17")
+      (at 220 -19.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "AF_DFF_LOW"
+      (uuid "20")
+      (at 251 -37.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "AA_MUX_2x1"
+      (uuid "24")
+      (at 214 -17.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "DA_FROM"
+      (uuid "35")
+      (at 212 -12)
+      (angle 0)
+      (lparam "JUNCTION_ID" "CE"))
+    (gate "DA_FROM"
+      (uuid "38")
+      (at 207.5 -16.5)
+      (angle 0)
+      (lparam "JUNCTION_ID" "D"))
+    (gate "AA_MUX_2x1"
+      (uuid "41")
+      (at 247 -14)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "AE_DFF_LOW"
+      (uuid "43")
+      (at 257.5 -17)
+      (angle 0)
+      (lparam "INPUT_BITS" "1")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_CLEAR" "false")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "SYNC_SET" "false"))
+    (gate "AA_MUX_2x1"
+      (uuid "47")
+      (at 252 -15)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "61")
+      (at 244.5 -8)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "65")
+      (at 242.5 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "71")
+      (at 262.5 -13)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "75")
+      (at 242.5 -11)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "DA_FROM"
+      (uuid "77")
+      (at 211 -41)
+      (angle 0)
+      (lparam "JUNCTION_ID" "CE"))
+    (gate "HA_JUNC_2"
+      (uuid "79")
+      (at 242.5 -10)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "DA_FROM"
+      (uuid "85")
+      (at 211.5 -37)
+      (angle 0)
+      (lparam "JUNCTION_ID" "D"))
+    (gate "HA_JUNC_2"
+      (uuid "87")
+      (at 262.5 -10)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "163")
+      (at 258.5 -34.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "171")
+      (at 262.5 -11)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "172")
+      (at 238.5 -32.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "173")
+      (at 242.5 -22)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "174")
+      (at 238.5 -31.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "175")
+      (at 262.5 -22)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "176")
+      (at 258.5 -31.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "177")
+      (at 262.5 -16.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_LABEL"
+      (uuid "178")
+      (at 247 -28.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Basic Cell")
+      (gparam "TEXT_HEIGHT" "1"))
+    (gate "AA_LABEL"
+      (uuid "179")
+      (at 227.5 -9.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Problem 12.11")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "180")
+      (at 258.5 -32.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "181")
+      (at 238.5 -43.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "182")
+      (at 258.5 -43.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "GA_LED"
+      (uuid "183")
+      (at 258.5 -38)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_LABEL"
+      (uuid "185")
+      (at 216 -32.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Using new D CE FF")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_MUX_2x1"
+      (uuid "239")
+      (at 243 -35.5)
+      (angle 0)
+      (lparam "INPUT_BITS" "2"))
+    (gate "HA_JUNC_2"
+      (uuid "240")
+      (at 240.5 -29.5)
+      (angle 90)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "241")
+      (at 238.5 -34.5)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "AA_LABEL"
+      (uuid "302")
+      (at 251 -7)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Basic Cell")
+      (gparam "TEXT_HEIGHT" "1"))
+    (wire
+      (ids "4")
+      (seg "1" h
+        (pts 216 -17.5 217 -17.5)
+        (connect "24" "OUT")
+        (connect "17" "IN_0")))
+    (wire
+      (ids "7")
+      (seg "1" h
+        (pts 210.5 -14.5 223 -14.5)
+        (cross 210.5 "3")
+        (cross 223 "5"))
+      (seg "3" v
+        (pts 210.5 -18.5 210.5 -14.5)
+        (cross -18.5 "4")
+        (cross -14.5 "1"))
+      (seg "4" h
+        (pts 210.5 -18.5 212 -18.5)
+        (connect "24" "IN_0")
+        (cross 210.5 "3"))
+      (seg "5" v
+        (pts 223 -17.5 223 -14.5)
+        (connect "17" "OUT_0")
+        (cross -14.5 "1")))
+    (wire
+      (ids "25")
+      (seg "0" v
+        (pts 214 -15 214 -12)
+        (connect "35" "IN_0")
+        (connect "24" "SEL_0")))
+    (wire
+      (ids "28")
+      (seg "1" h
+        (pts 209.5 -16.5 212 -16.5)
+        (connect "24" "IN_1")
+        (connect "38" "IN_0")))
+    (wire
+      (ids "29")
+      (seg "0" h
+        (pts 254 -15 254.5 -15)
+        (connect "43" "IN_0")
+        (connect "47" "OUT")))
+    (wire
+      (ids "42")
+      (seg "1" h
+        (pts 245 -35.5 248 -35.5)
+        (connect "239" "OUT")
+        (connect "20" "IN_0")))
+    (wire
+      (ids "43")
+      (seg "0" h
+        (pts 249 -14 250 -14)
+        (connect "41" "OUT")
+        (connect "47" "IN_1")))
+    (wire
+      (ids "44")
+      (seg "0" v
+        (pts 244.5 -15 244.5 -9)
+        (connect "61" "N_in0")
+        (cross -15 "2"))
+      (seg "2" h
+        (pts 244.5 -15 245 -15)
+        (connect "41" "IN_0")
+        (cross 244.5 "0")))
+    (wire
+      (ids "45")
+      (seg "0" v
+        (pts 247 -11.5 247 -11)
+        (connect "41" "SEL_0")
+        (cross -11 "1"))
+      (seg "1" h
+        (pts 243.5 -11 261.5 -11)
+        (connect "75" "N_in1")
+        (connect "171" "N_in0")
+        (cross 247 "0")))
+    (wire
+      (ids "46")
+      (seg "0" v
+        (pts 252 -12.5 252 -10)
+        (connect "47" "SEL_0")
+        (cross -10 "1"))
+      (seg "1" h
+        (pts 243.5 -10 261.5 -10)
+        (connect "79" "N_in1")
+        (connect "87" "N_in0")
+        (cross 252 "0")))
+    (wire
+      (ids "47")
+      (seg "1" h
+        (pts 243.5 -22 261.5 -22)
+        (connect "173" "N_in1")
+        (connect "175" "N_in0")
+        (cross 254.5 "4"))
+      (seg "4" v
+        (pts 254.5 -22 254.5 -18)
+        (connect "43" "clock")
+        (cross -22 "1")))
+    (wire
+      (ids "48")
+      (seg "1" h
+        (pts 243.5 -13 245 -13)
+        (connect "41" "IN_1")
+        (connect "65" "N_in1")))
+    (wire
+      (ids "52")
+      (seg "0" v
+        (pts 240.5 -36.5 240.5 -30.5)
+        (connect "240" "N_in0")
+        (cross -36.5 "2"))
+      (seg "2" h
+        (pts 240.5 -36.5 241 -36.5)
+        (connect "239" "IN_0")
+        (cross 240.5 "0")))
+    (wire
+      (ids "53")
+      (seg "0" v
+        (pts 243 -33 243 -32.5)
+        (connect "239" "SEL_0")
+        (cross -32.5 "1"))
+      (seg "1" h
+        (pts 239.5 -32.5 257.5 -32.5)
+        (connect "172" "N_in1")
+        (connect "180" "N_in0")
+        (cross 243 "0")))
+    (wire
+      (ids "54")
+      (seg "1" h
+        (pts 239.5 -31.5 257.5 -31.5)
+        (connect "174" "N_in1")
+        (connect "176" "N_in0")
+        (cross 247 "2"))
+      (seg "2" v
+        (pts 247 -39.5 247 -31.5)
+        (cross -39.5 "3")
+        (cross -31.5 "1"))
+      (seg "3" h
+        (pts 247 -39.5 248 -39.5)
+        (connect "20" "clock_enable")
+        (cross 247 "2")))
+    (wire
+      (ids "55")
+      (seg "1" h
+        (pts 239.5 -43.5 257.5 -43.5)
+        (connect "181" "N_in1")
+        (connect "182" "N_in0")
+        (cross 245.5 "2"))
+      (seg "2" v
+        (pts 245.5 -43.5 245.5 -37.5)
+        (cross -43.5 "1")
+        (cross -37.5 "3"))
+      (seg "3" h
+        (pts 245.5 -37.5 248 -37.5)
+        (connect "20" "clock")
+        (cross 245.5 "2")))
+    (wire
+      (ids "116")
+      (seg "1" h
+        (pts 239.5 -34.5 241 -34.5)
+        (connect "241" "N_in1")
+        (connect "239" "IN_1")))
+    (wire
+      (ids "117")
+      (seg "0" v
+        (pts 256.5 -38 256.5 -34.5)
+        (cross -38 "6")
+        (cross -35.5 "7")
+        (cross -34.5 "1"))
+      (seg "1" h
+        (pts 256.5 -34.5 257.5 -34.5)
+        (connect "163" "N_in0")
+        (cross 256.5 "0"))
+      (seg "6" h
+        (pts 256.5 -38 257.5 -38)
+        (connect "183" "N_in0")
+        (cross 256.5 "0"))
+      (seg "7" h
+        (pts 254 -35.5 256.5 -35.5)
+        (connect "20" "OUT_0")
+        (cross 256.5 "0")))
+    (wire
+      (ids "236")
+      (seg "0" v
+        (pts 260.5 -16.5 260.5 -12)
+        (connect "43" "OUT_0")
+        (cross -16.5 "6")
+        (cross -13 "1")
+        (cross -12 "2"))
+      (seg "1" h
+        (pts 260.5 -13 261.5 -13)
+        (connect "71" "N_in0")
+        (cross 260.5 "0"))
+      (seg "2" h
+        (pts 249.5 -12 260.5 -12)
+        (cross 249.5 "3")
+        (cross 260.5 "0"))
+      (seg "3" v
+        (pts 249.5 -16 249.5 -12)
+        (cross -16 "7")
+        (cross -12 "2"))
+      (seg "6" h
+        (pts 260.5 -16.5 261.5 -16.5)
+        (connect "177" "N_in0")
+        (cross 260.5 "0"))
+      (seg "7" h
+        (pts 249.5 -16 250 -16)
+        (connect "47" "IN_0")
+        (cross 249.5 "3"))))
+  (page 7)
+  (page 8)
+  (page 9
+    (gate "AA_LABEL"
+      (uuid "16")
+      (at 462 367)
+      (angle 0)
+      (gparam "LABEL_TEXT" "32 bit shift register")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "GA_LED"
+      (uuid "28")
+      (at 412 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.76,-0.76,0.76,0.76"))
+    (gate "AA_LABEL"
+      (uuid "39")
+      (at 403.5 355)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Load/Shift")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "AA_TOGGLE"
+      (uuid "55")
+      (at 527.5 349)
+      (angle 180)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "63")
+      (at 532.5 352.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "shift input")
+      (gparam "TEXT_HEIGHT" "2"))
+    (gate "FF_GND"
+      (uuid "358")
+      (at 425.5 345)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "BA_SHIFT_REGISTER_4"
+      (uuid "359")
+      (at 432 347.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-1.3,0.8,1.3")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "GE_LED_DISPLAY_4BIT"
+      (uuid "360")
+      (at 438 336.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-1.9,-2.9,1.9,3.9")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_LOAD" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "CC_PULSE"
+      (uuid "361")
+      (at 402 340.5)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.75,-0.75,0.75,0.75")
+      (gparam "PULSE_WIDTH" "1"))
+    (gate "EE_VDD"
+      (uuid "362")
+      (at 443 347.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "HA_JUNC_2"
+      (uuid "365")
+      (at 419.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "367")
+      (at 443.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "369")
+      (at 424.5 358)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "10"))
+    (gate "AA_TOGGLE"
+      (uuid "371")
+      (at 402.5 351)
+      (angle 0)
+      (gparam "CLICK_BOX" "-0.76,-0.76,0.76,0.76")
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "HA_JUNC_2"
+      (uuid "373")
+      (at 419.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "375")
+      (at 443.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "377")
+      (at 419.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "379")
+      (at 443.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "FF_GND"
+      (uuid "392")
+      (at 451.5 345)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "BA_SHIFT_REGISTER_4"
+      (uuid "393")
+      (at 458 347.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-1.3,0.8,1.3")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "GE_LED_DISPLAY_4BIT"
+      (uuid "394")
+      (at 464 336.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-1.9,-2.9,1.9,3.9")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_LOAD" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "EE_VDD"
+      (uuid "395")
+      (at 469 347.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "HA_JUNC_2"
+      (uuid "396")
+      (at 445.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "397")
+      (at 469.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "398")
+      (at 450.5 358)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "11"))
+    (gate "HA_JUNC_2"
+      (uuid "399")
+      (at 445.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "400")
+      (at 469.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "401")
+      (at 445.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "402")
+      (at 469.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "FF_GND"
+      (uuid "403")
+      (at 477.5 345)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "BA_SHIFT_REGISTER_4"
+      (uuid "404")
+      (at 484 347.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-1.3,0.8,1.3")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "GE_LED_DISPLAY_4BIT"
+      (uuid "405")
+      (at 490 336.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-1.9,-2.9,1.9,3.9")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_LOAD" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "EE_VDD"
+      (uuid "406")
+      (at 495 347.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "HA_JUNC_2"
+      (uuid "407")
+      (at 471.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "408")
+      (at 495.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "409")
+      (at 476.5 358)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "12"))
+    (gate "HA_JUNC_2"
+      (uuid "410")
+      (at 471.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "411")
+      (at 495.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "412")
+      (at 471.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "413")
+      (at 495.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "FF_GND"
+      (uuid "414")
+      (at 503.5 345)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "BA_SHIFT_REGISTER_4"
+      (uuid "415")
+      (at 510 347.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-0.8,-1.3,0.8,1.3")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "MAX_COUNT" "15")
+      (lparam "SYNC_CLEAR" "true")
+      (lparam "SYNC_LOAD" "true")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "GE_LED_DISPLAY_4BIT"
+      (uuid "416")
+      (at 516 336.5)
+      (angle 0)
+      (gparam "VALUE_BOX" "-1.9,-2.9,1.9,3.9")
+      (lparam "CURRENT_VALUE" "0")
+      (lparam "INPUT_BITS" "4")
+      (lparam "NO_HOLD" "true")
+      (lparam "SYNC_LOAD" "false")
+      (lparam "UNKNOWN_OUTPUTS" "false"))
+    (gate "EE_VDD"
+      (uuid "417")
+      (at 521 347.5)
+      (angle 0)
+      (lparam "OUTPUT_BITS" "1")
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "HA_JUNC_2"
+      (uuid "418")
+      (at 497.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "419")
+      (at 521.5 342)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "DD_KEYPAD_HEX"
+      (uuid "420")
+      (at 502.5 358)
+      (angle 0)
+      (gparam "KEYPAD_BOX_0" "-3.65,3.05,-2.05,5.65")
+      (gparam "KEYPAD_BOX_1" "-1.76,3.05,-0.16,5.65")
+      (gparam "KEYPAD_BOX_2" "0.15,3.05,1.75,5.65")
+      (gparam "KEYPAD_BOX_3" "2.05,3.05,3.65,5.65")
+      (gparam "KEYPAD_BOX_4" "-3.65,0.15,-2.05,2.75")
+      (gparam "KEYPAD_BOX_5" "-1.76,0.15,-0.16,2.75")
+      (gparam "KEYPAD_BOX_6" "0.15,0.15,1.75,2.75")
+      (gparam "KEYPAD_BOX_7" "2.05,0.15,3.65,2.75")
+      (gparam "KEYPAD_BOX_8" "-3.65,-2.75,-2.05,-0.15")
+      (gparam "KEYPAD_BOX_9" "-1.76,-2.75,-0.16,-0.15")
+      (gparam "KEYPAD_BOX_A" "0.15,-2.75,1.75,-0.15")
+      (gparam "KEYPAD_BOX_B" "2.05,-2.75,3.65,-0.15")
+      (gparam "KEYPAD_BOX_C" "-3.65,-5.65,-2.05,-3.05")
+      (gparam "KEYPAD_BOX_D" "-1.76,-5.65,-0.16,-3.05")
+      (gparam "KEYPAD_BOX_E" "0.15,-5.65,1.75,-3.05")
+      (gparam "KEYPAD_BOX_F" "2.05,-5.65,3.65,-3.05")
+      (lparam "OUTPUT_BITS" "4")
+      (lparam "OUTPUT_NUM" "13"))
+    (gate "HA_JUNC_2"
+      (uuid "421")
+      (at 497.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "422")
+      (at 521.5 351)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "423")
+      (at 497.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (gate "HA_JUNC_2"
+      (uuid "424")
+      (at 521.5 349)
+      (angle 0)
+      (gparam "LED_BOX" "-0.25,-0.25,0.25,0.25"))
+    (wire
+      (ids "30")
+      (seg "1" h
+        (pts 413 349 418.5 349)
+        (connect "377" "N_in0")
+        (connect "28" "N_in1")))
+    (wire
+      (ids "41")
+      (seg "1" h
+        (pts 522.5 349 525.5 349)
+        (connect "424" "N_in1")
+        (connect "55" "OUT_0")))
+    (wire
+      (ids "257")
+      (seg "1" h
+        (pts 425.5 347.5 427 347.5)
+        (connect "359" "clear")
+        (cross 425.5 "3"))
+      (seg "3" v
+        (pts 425.5 346 425.5 347.5)
+        (connect "358" "OUT_0")
+        (cross 347.5 "1")))
+    (wire
+      (ids "259")
+      (seg "0" v
+        (pts 430.5 338.5 430.5 344)
+        (connect "359" "OUT_3")
+        (cross 338.5 "1"))
+      (seg "1" h
+        (pts 430.5 338.5 435 338.5)
+        (connect "360" "IN_3")
+        (cross 430.5 "0")))
+    (wire
+      (ids "260")
+      (seg "0" v
+        (pts 431.5 337.5 431.5 344)
+        (connect "359" "OUT_2")
+        (cross 337.5 "1"))
+      (seg "1" h
+        (pts 431.5 337.5 435 337.5)
+        (connect "360" "IN_2")
+        (cross 431.5 "0")))
+    (wire
+      (ids "261")
+      (seg "0" v
+        (pts 432.5 336.5 432.5 344)
+        (connect "359" "OUT_1")
+        (cross 336.5 "1"))
+      (seg "1" h
+        (pts 432.5 336.5 435 336.5)
+        (connect "360" "IN_1")
+        (cross 432.5 "0")))
+    (wire
+      (ids "262")
+      (seg "0" v
+        (pts 433.5 335.5 433.5 344)
+        (connect "359" "OUT_0")
+        (cross 335.5 "1"))
+      (seg "1" h
+        (pts 433.5 335.5 435 335.5)
+        (connect "360" "IN_0")
+        (cross 433.5 "0")))
+    (wire
+      (ids "263")
+      (seg "0" v
+        (pts 443 345.5 443 346.5)
+        (connect "362" "OUT_0")
+        (cross 345.5 "1"))
+      (seg "1" h
+        (pts 437 345.5 443 345.5)
+        (connect "359" "shift_left")
+        (cross 439.5 "2")
+        (cross 443 "0"))
+      (seg "2" v
+        (pts 439.5 345.5 439.5 347.5)
+        (cross 345.5 "1")
+        (cross 347.5 "3"))
+      (seg "3" h
+        (pts 437 347.5 439.5 347.5)
+        (connect "359" "shift_enable")
+        (cross 439.5 "2")))
+    (wire
+      (ids "265")
+      (seg "1" h
+        (pts 420.5 342 442.5 342)
+        (connect "365" "N_in1")
+        (connect "367" "N_in0")
+        (cross 427 "4"))
+      (seg "4" v
+        (pts 427 342 427 346.5)
+        (connect "359" "clock")
+        (cross 342 "1")))
+    (wire
+      (ids "266")
+      (seg "0" v
+        (pts 430.5 351 430.5 361)
+        (connect "359" "IN_3")
+        (cross 361 "1"))
+      (seg "1" h
+        (pts 429.5 361 430.5 361)
+        (connect "369" "OUT_3")
+        (cross 430.5 "0")))
+    (wire
+      (ids "267")
+      (seg "0" v
+        (pts 431.5 351 431.5 359)
+        (connect "359" "IN_2")
+        (cross 359 "1"))
+      (seg "1" h
+        (pts 429.5 359 431.5 359)
+        (connect "369" "OUT_2")
+        (cross 431.5 "0")))
+    (wire
+      (ids "268")
+      (seg "0" v
+        (pts 432.5 351 432.5 357)
+        (connect "359" "IN_1")
+        (cross 357 "1"))
+      (seg "1" h
+        (pts 429.5 357 432.5 357)
+        (connect "369" "OUT_1")
+        (cross 432.5 "0")))
+    (wire
+      (ids "269")
+      (seg "0" v
+        (pts 433.5 351 433.5 355)
+        (connect "359" "IN_0")
+        (cross 355 "1"))
+      (seg "1" h
+        (pts 429.5 355 433.5 355)
+        (connect "369" "OUT_0")
+        (cross 433.5 "0")))
+    (wire
+      (ids "270")
+      (seg "2" h
+        (pts 420.5 351.5 442.5 351.5)
+        (cross 420.5 "4")
+        (cross 438.5 "6")
+        (cross 442.5 "5"))
+      (seg "4" v
+        (pts 420.5 351 420.5 351.5)
+        (connect "373" "N_in1")
+        (cross 351.5 "2"))
+      (seg "5" v
+        (pts 442.5 351 442.5 351.5)
+        (connect "375" "N_in0")
+        (cross 351.5 "2"))
+      (seg "6" v
+        (pts 438.5 346.5 438.5 351.5)
+        (cross 346.5 "7")
+        (cross 351.5 "2"))
+      (seg "7" h
+        (pts 437 346.5 438.5 346.5)
+        (connect "359" "load")
+        (cross 438.5 "6")))
+    (wire
+      (ids "271")
+      (seg "1" h
+        (pts 420.5 349 427 349)
+        (connect "359" "carry_out")
+        (connect "377" "N_in1")))
+    (wire
+      (ids "272")
+      (seg "1" h
+        (pts 437 349 442.5 349)
+        (connect "359" "carry_in")
+        (connect "379" "N_in0")))
+    (wire
+      (ids "319")
+      (seg "1" h
+        (pts 451.5 347.5 453 347.5)
+        (connect "393" "clear")
+        (cross 451.5 "3"))
+      (seg "3" v
+        (pts 451.5 346 451.5 347.5)
+        (connect "392" "OUT_0")
+        (cross 347.5 "1")))
+    (wire
+      (ids "320")
+      (seg "0" v
+        (pts 456.5 338.5 456.5 344)
+        (connect "393" "OUT_3")
+        (cross 338.5 "1"))
+      (seg "1" h
+        (pts 456.5 338.5 461 338.5)
+        (connect "394" "IN_3")
+        (cross 456.5 "0")))
+    (wire
+      (ids "321")
+      (seg "0" v
+        (pts 457.5 337.5 457.5 344)
+        (connect "393" "OUT_2")
+        (cross 337.5 "1"))
+      (seg "1" h
+        (pts 457.5 337.5 461 337.5)
+        (connect "394" "IN_2")
+        (cross 457.5 "0")))
+    (wire
+      (ids "322")
+      (seg "0" v
+        (pts 458.5 336.5 458.5 344)
+        (connect "393" "OUT_1")
+        (cross 336.5 "1"))
+      (seg "1" h
+        (pts 458.5 336.5 461 336.5)
+        (connect "394" "IN_1")
+        (cross 458.5 "0")))
+    (wire
+      (ids "323")
+      (seg "0" v
+        (pts 459.5 335.5 459.5 344)
+        (connect "393" "OUT_0")
+        (cross 335.5 "1"))
+      (seg "1" h
+        (pts 459.5 335.5 461 335.5)
+        (connect "394" "IN_0")
+        (cross 459.5 "0")))
+    (wire
+      (ids "324")
+      (seg "0" v
+        (pts 469 345.5 469 346.5)
+        (connect "395" "OUT_0")
+        (cross 345.5 "1"))
+      (seg "1" h
+        (pts 463 345.5 469 345.5)
+        (connect "393" "shift_left")
+        (cross 465.5 "2")
+        (cross 469 "0"))
+      (seg "2" v
+        (pts 465.5 345.5 465.5 347.5)
+        (cross 345.5 "1")
+        (cross 347.5 "3"))
+      (seg "3" h
+        (pts 463 347.5 465.5 347.5)
+        (connect "393" "shift_enable")
+        (cross 465.5 "2")))
+    (wire
+      (ids "325")
+      (seg "1" h
+        (pts 446.5 342 468.5 342)
+        (connect "397" "N_in0")
+        (connect "396" "N_in1")
+        (cross 453 "4"))
+      (seg "4" v
+        (pts 453 342 453 346.5)
+        (connect "393" "clock")
+        (cross 342 "1")))
+    (wire
+      (ids "326")
+      (seg "0" v
+        (pts 456.5 351 456.5 361)
+        (connect "393" "IN_3")
+        (cross 361 "1"))
+      (seg "1" h
+        (pts 455.5 361 456.5 361)
+        (connect "398" "OUT_3")
+        (cross 456.5 "0")))
+    (wire
+      (ids "327")
+      (seg "0" v
+        (pts 457.5 351 457.5 359)
+        (connect "393" "IN_2")
+        (cross 359 "1"))
+      (seg "1" h
+        (pts 455.5 359 457.5 359)
+        (connect "398" "OUT_2")
+        (cross 457.5 "0")))
+    (wire
+      (ids "328")
+      (seg "0" v
+        (pts 458.5 351 458.5 357)
+        (connect "393" "IN_1")
+        (cross 357 "1"))
+      (seg "1" h
+        (pts 455.5 357 458.5 357)
+        (connect "398" "OUT_1")
+        (cross 458.5 "0")))
+    (wire
+      (ids "329")
+      (seg "0" v
+        (pts 459.5 351 459.5 355)
+        (connect "393" "IN_0")
+        (cross 355 "1"))
+      (seg "1" h
+        (pts 455.5 355 459.5 355)
+        (connect "398" "OUT_0")
+        (cross 459.5 "0")))
+    (wire
+      (ids "330")
+      (seg "2" h
+        (pts 446.5 351.5 468.5 351.5)
+        (cross 446.5 "4")
+        (cross 464.5 "6")
+        (cross 468.5 "5"))
+      (seg "4" v
+        (pts 446.5 351 446.5 351.5)
+        (connect "399" "N_in1")
+        (cross 351.5 "2"))
+      (seg "5" v
+        (pts 468.5 351 468.5 351.5)
+        (connect "400" "N_in0")
+        (cross 351.5 "2"))
+      (seg "6" v
+        (pts 464.5 346.5 464.5 351.5)
+        (cross 346.5 "7")
+        (cross 351.5 "2"))
+      (seg "7" h
+        (pts 463 346.5 464.5 346.5)
+        (connect "393" "load")
+        (cross 464.5 "6")))
+    (wire
+      (ids "331")
+      (seg "1" h
+        (pts 446.5 349 453 349)
+        (connect "401" "N_in1")
+        (connect "393" "carry_out")))
+    (wire
+      (ids "332")
+      (seg "1" h
+        (pts 463 349 468.5 349)
+        (connect "402" "N_in0")
+        (connect "393" "carry_in")))
+    (wire
+      (ids "333")
+      (seg "0" v
+        (pts 444.5 351 444.5 351)
+        (connect "399" "N_in0")
+        (connect "375" "N_in1")))
+    (wire
+      (ids "334")
+      (seg "0" v
+        (pts 444.5 342 444.5 342)
+        (connect "396" "N_in0")
+        (connect "367" "N_in1")))
+    (wire
+      (ids "335")
+      (seg "0" v
+        (pts 444.5 349 444.5 349)
+        (connect "401" "N_in0")
+        (connect "379" "N_in1")))
+    (wire
+      (ids "336")
+      (seg "1" h
+        (pts 477.5 347.5 479 347.5)
+        (connect "404" "clear")
+        (cross 477.5 "3"))
+      (seg "3" v
+        (pts 477.5 346 477.5 347.5)
+        (connect "403" "OUT_0")
+        (cross 347.5 "1")))
+    (wire
+      (ids "337")
+      (seg "0" v
+        (pts 482.5 338.5 482.5 344)
+        (connect "404" "OUT_3")
+        (cross 338.5 "1"))
+      (seg "1" h
+        (pts 482.5 338.5 487 338.5)
+        (connect "405" "IN_3")
+        (cross 482.5 "0")))
+    (wire
+      (ids "338")
+      (seg "0" v
+        (pts 483.5 337.5 483.5 344)
+        (connect "404" "OUT_2")
+        (cross 337.5 "1"))
+      (seg "1" h
+        (pts 483.5 337.5 487 337.5)
+        (connect "405" "IN_2")
+        (cross 483.5 "0")))
+    (wire
+      (ids "339")
+      (seg "0" v
+        (pts 484.5 336.5 484.5 344)
+        (connect "404" "OUT_1")
+        (cross 336.5 "1"))
+      (seg "1" h
+        (pts 484.5 336.5 487 336.5)
+        (connect "405" "IN_1")
+        (cross 484.5 "0")))
+    (wire
+      (ids "340")
+      (seg "0" v
+        (pts 485.5 335.5 485.5 344)
+        (connect "404" "OUT_0")
+        (cross 335.5 "1"))
+      (seg "1" h
+        (pts 485.5 335.5 487 335.5)
+        (connect "405" "IN_0")
+        (cross 485.5 "0")))
+    (wire
+      (ids "341")
+      (seg "0" v
+        (pts 495 345.5 495 346.5)
+        (connect "406" "OUT_0")
+        (cross 345.5 "1"))
+      (seg "1" h
+        (pts 489 345.5 495 345.5)
+        (connect "404" "shift_left")
+        (cross 491.5 "2")
+        (cross 495 "0"))
+      (seg "2" v
+        (pts 491.5 345.5 491.5 347.5)
+        (cross 345.5 "1")
+        (cross 347.5 "3"))
+      (seg "3" h
+        (pts 489 347.5 491.5 347.5)
+        (connect "404" "shift_enable")
+        (cross 491.5 "2")))
+    (wire
+      (ids "342")
+      (seg "1" h
+        (pts 472.5 342 494.5 342)
+        (connect "408" "N_in0")
+        (connect "407" "N_in1")
+        (cross 479 "4"))
+      (seg "4" v
+        (pts 479 342 479 346.5)
+        (connect "404" "clock")
+        (cross 342 "1")))
+    (wire
+      (ids "343")
+      (seg "0" v
+        (pts 482.5 351 482.5 361)
+        (connect "404" "IN_3")
+        (cross 361 "1"))
+      (seg "1" h
+        (pts 481.5 361 482.5 361)
+        (connect "409" "OUT_3")
+        (cross 482.5 "0")))
+    (wire
+      (ids "344")
+      (seg "0" v
+        (pts 483.5 351 483.5 359)
+        (connect "404" "IN_2")
+        (cross 359 "1"))
+      (seg "1" h
+        (pts 481.5 359 483.5 359)
+        (connect "409" "OUT_2")
+        (cross 483.5 "0")))
+    (wire
+      (ids "345")
+      (seg "0" v
+        (pts 484.5 351 484.5 357)
+        (connect "404" "IN_1")
+        (cross 357 "1"))
+      (seg "1" h
+        (pts 481.5 357 484.5 357)
+        (connect "409" "OUT_1")
+        (cross 484.5 "0")))
+    (wire
+      (ids "346")
+      (seg "0" v
+        (pts 485.5 351 485.5 355)
+        (connect "404" "IN_0")
+        (cross 355 "1"))
+      (seg "1" h
+        (pts 481.5 355 485.5 355)
+        (connect "409" "OUT_0")
+        (cross 485.5 "0")))
+    (wire
+      (ids "347")
+      (seg "2" h
+        (pts 472.5 351.5 494.5 351.5)
+        (cross 472.5 "4")
+        (cross 490.5 "6")
+        (cross 494.5 "5"))
+      (seg "4" v
+        (pts 472.5 351 472.5 351.5)
+        (connect "410" "N_in1")
+        (cross 351.5 "2"))
+      (seg "5" v
+        (pts 494.5 351 494.5 351.5)
+        (connect "411" "N_in0")
+        (cross 351.5 "2"))
+      (seg "6" v
+        (pts 490.5 346.5 490.5 351.5)
+        (cross 346.5 "7")
+        (cross 351.5 "2"))
+      (seg "7" h
+        (pts 489 346.5 490.5 346.5)
+        (connect "404" "load")
+        (cross 490.5 "6")))
+    (wire
+      (ids "348")
+      (seg "1" h
+        (pts 472.5 349 479 349)
+        (connect "412" "N_in1")
+        (connect "404" "carry_out")))
+    (wire
+      (ids "349")
+      (seg "1" h
+        (pts 489 349 494.5 349)
+        (connect "413" "N_in0")
+        (connect "404" "carry_in")))
+    (wire
+      (ids "350")
+      (seg "0" v
+        (pts 470.5 342 470.5 342)
+        (connect "397" "N_in1")
+        (connect "407" "N_in0")))
+    (wire
+      (ids "351")
+      (seg "0" v
+        (pts 470.5 351 470.5 351)
+        (connect "400" "N_in1")
+        (connect "410" "N_in0")))
+    (wire
+      (ids "352")
+      (seg "0" v
+        (pts 470.5 349 470.5 349)
+        (connect "402" "N_in1")
+        (connect "412" "N_in0")))
+    (wire
+      (ids "353")
+      (seg "1" h
+        (pts 503.5 347.5 505 347.5)
+        (connect "415" "clear")
+        (cross 503.5 "3"))
+      (seg "3" v
+        (pts 503.5 346 503.5 347.5)
+        (connect "414" "OUT_0")
+        (cross 347.5 "1")))
+    (wire
+      (ids "354")
+      (seg "0" v
+        (pts 508.5 338.5 508.5 344)
+        (connect "415" "OUT_3")
+        (cross 338.5 "1"))
+      (seg "1" h
+        (pts 508.5 338.5 513 338.5)
+        (connect "416" "IN_3")
+        (cross 508.5 "0")))
+    (wire
+      (ids "355")
+      (seg "0" v
+        (pts 509.5 337.5 509.5 344)
+        (connect "415" "OUT_2")
+        (cross 337.5 "1"))
+      (seg "1" h
+        (pts 509.5 337.5 513 337.5)
+        (connect "416" "IN_2")
+        (cross 509.5 "0")))
+    (wire
+      (ids "356")
+      (seg "0" v
+        (pts 510.5 336.5 510.5 344)
+        (connect "415" "OUT_1")
+        (cross 336.5 "1"))
+      (seg "1" h
+        (pts 510.5 336.5 513 336.5)
+        (connect "416" "IN_1")
+        (cross 510.5 "0")))
+    (wire
+      (ids "357")
+      (seg "0" v
+        (pts 511.5 335.5 511.5 344)
+        (connect "415" "OUT_0")
+        (cross 335.5 "1"))
+      (seg "1" h
+        (pts 511.5 335.5 513 335.5)
+        (connect "416" "IN_0")
+        (cross 511.5 "0")))
+    (wire
+      (ids "358")
+      (seg "0" v
+        (pts 521 345.5 521 346.5)
+        (connect "417" "OUT_0")
+        (cross 345.5 "1"))
+      (seg "1" h
+        (pts 515 345.5 521 345.5)
+        (connect "415" "shift_left")
+        (cross 517.5 "2")
+        (cross 521 "0"))
+      (seg "2" v
+        (pts 517.5 345.5 517.5 347.5)
+        (cross 345.5 "1")
+        (cross 347.5 "3"))
+      (seg "3" h
+        (pts 515 347.5 517.5 347.5)
+        (connect "415" "shift_enable")
+        (cross 517.5 "2")))
+    (wire
+      (ids "359")
+      (seg "1" h
+        (pts 498.5 342 520.5 342)
+        (connect "419" "N_in0")
+        (connect "418" "N_in1")
+        (cross 505 "4"))
+      (seg "4" v
+        (pts 505 342 505 346.5)
+        (connect "415" "clock")
+        (cross 342 "1")))
+    (wire
+      (ids "360")
+      (seg "0" v
+        (pts 508.5 351 508.5 361)
+        (connect "415" "IN_3")
+        (cross 361 "1"))
+      (seg "1" h
+        (pts 507.5 361 508.5 361)
+        (connect "420" "OUT_3")
+        (cross 508.5 "0")))
+    (wire
+      (ids "361")
+      (seg "0" v
+        (pts 509.5 351 509.5 359)
+        (connect "415" "IN_2")
+        (cross 359 "1"))
+      (seg "1" h
+        (pts 507.5 359 509.5 359)
+        (connect "420" "OUT_2")
+        (cross 509.5 "0")))
+    (wire
+      (ids "362")
+      (seg "0" v
+        (pts 510.5 351 510.5 357)
+        (connect "415" "IN_1")
+        (cross 357 "1"))
+      (seg "1" h
+        (pts 507.5 357 510.5 357)
+        (connect "420" "OUT_1")
+        (cross 510.5 "0")))
+    (wire
+      (ids "363")
+      (seg "0" v
+        (pts 511.5 351 511.5 355)
+        (connect "415" "IN_0")
+        (cross 355 "1"))
+      (seg "1" h
+        (pts 507.5 355 511.5 355)
+        (connect "420" "OUT_0")
+        (cross 511.5 "0")))
+    (wire
+      (ids "364")
+      (seg "2" h
+        (pts 498.5 351.5 520.5 351.5)
+        (cross 498.5 "4")
+        (cross 516.5 "6")
+        (cross 520.5 "5"))
+      (seg "4" v
+        (pts 498.5 351 498.5 351.5)
+        (connect "421" "N_in1")
+        (cross 351.5 "2"))
+      (seg "5" v
+        (pts 520.5 351 520.5 351.5)
+        (connect "422" "N_in0")
+        (cross 351.5 "2"))
+      (seg "6" v
+        (pts 516.5 346.5 516.5 351.5)
+        (cross 346.5 "7")
+        (cross 351.5 "2"))
+      (seg "7" h
+        (pts 515 346.5 516.5 346.5)
+        (connect "415" "load")
+        (cross 516.5 "6")))
+    (wire
+      (ids "365")
+      (seg "1" h
+        (pts 498.5 349 505 349)
+        (connect "423" "N_in1")
+        (connect "415" "carry_out")))
+    (wire
+      (ids "366")
+      (seg "1" h
+        (pts 515 349 520.5 349)
+        (connect "424" "N_in0")
+        (connect "415" "carry_in")))
+    (wire
+      (ids "367")
+      (seg "0" v
+        (pts 496.5 342 496.5 342)
+        (connect "408" "N_in1")
+        (connect "418" "N_in0")))
+    (wire
+      (ids "368")
+      (seg "0" v
+        (pts 496.5 351 496.5 351)
+        (connect "411" "N_in1")
+        (connect "421" "N_in0")))
+    (wire
+      (ids "369")
+      (seg "0" v
+        (pts 496.5 349 496.5 349)
+        (connect "413" "N_in1")
+        (connect "423" "N_in0")))
+    (wire
+      (ids "370")
+      (seg "1" h
+        (pts 404.5 351 418.5 351)
+        (connect "373" "N_in0")
+        (connect "371" "OUT_0")))
+    (wire
+      (ids "371")
+      (seg "0" v
+        (pts 411.5 340.5 411.5 342)
+        (cross 340.5 "2")
+        (cross 342 "1"))
+      (seg "1" h
+        (pts 411.5 342 418.5 342)
+        (connect "365" "N_in0")
+        (cross 411.5 "0"))
+      (seg "2" h
+        (pts 404 340.5 411.5 340.5)
+        (connect "361" "OUT_0")
+        (cross 411.5 "0")))))

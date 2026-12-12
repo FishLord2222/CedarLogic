@@ -11,3 +11,5 @@ These are the complete maintained Qt desktop source archives for the packaged re
 The older top-level source tree and GitHub’s automatically generated tag archives may differ from these maintained desktop sources. Keep new desktop source snapshots here when publishing installer-only release downloads.
 
 The v3.09 Hotfix snapshot contains the shared wire fixes and the Enter-key dialog fix, with Windows internal build 3.0.9.3. The corresponding RPM package revision is 3.09-8.fc44. Previous source snapshots remain recoverable in Git history.
+
+The maintained 4.00 desktop source is available in [CedarLogic-4.00](CedarLogic-4.00/); its matching source archive is attached to the v4.00 release.

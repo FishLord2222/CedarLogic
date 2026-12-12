@@ -1,0 +1,429 @@
+(cedarlogic
+  (version 3)
+  (generator "CedarLogic 4.00 direct segment example")
+  (page 0
+    (gate "GL_SEGMENT_DISPLAY_16"
+      (uuid "500000")
+      (at 0 0)
+      (angle 0))
+    (gate "AA_LABEL"
+      (uuid "500001")
+      (at 0 16)
+      (angle 0)
+      (gparam "LABEL_TEXT" "16-segment / direct drive")
+      (gparam "TEXT_HEIGHT" "1.2"))
+    (gate "AA_LABEL"
+      (uuid "500002")
+      (at 0 14)
+      (angle 0)
+      (gparam "LABEL_TEXT" "One toggle per segment (active high)")
+      (gparam "TEXT_HEIGHT" "0.65"))
+    (gate "AA_TOGGLE"
+      (uuid "500100")
+      (at -15 12)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500200")
+      (at -19 12)
+      (angle 0)
+      (gparam "LABEL_TEXT" "A1")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500101")
+      (at -15 9)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500201")
+      (at -19 9)
+      (angle 0)
+      (gparam "LABEL_TEXT" "A2")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500102")
+      (at -15 6)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500202")
+      (at -19 6)
+      (angle 0)
+      (gparam "LABEL_TEXT" "B")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500103")
+      (at -15 3)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500203")
+      (at -19 3)
+      (angle 0)
+      (gparam "LABEL_TEXT" "C")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500104")
+      (at -15 0)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500204")
+      (at -19 0)
+      (angle 0)
+      (gparam "LABEL_TEXT" "D1")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500105")
+      (at -15 -3)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500205")
+      (at -19 -3)
+      (angle 0)
+      (gparam "LABEL_TEXT" "D2")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500106")
+      (at -15 -6)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500206")
+      (at -19 -6)
+      (angle 0)
+      (gparam "LABEL_TEXT" "E")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500107")
+      (at -15 -9)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500207")
+      (at -19 -9)
+      (angle 0)
+      (gparam "LABEL_TEXT" "F")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500108")
+      (at -15 -12)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500208")
+      (at -19 -12)
+      (angle 0)
+      (gparam "LABEL_TEXT" "G1")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500109")
+      (at 15 12)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500209")
+      (at 19 12)
+      (angle 0)
+      (gparam "LABEL_TEXT" "G2")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500110")
+      (at 15 9)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500210")
+      (at 19 9)
+      (angle 0)
+      (gparam "LABEL_TEXT" "H")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500111")
+      (at 15 6)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500211")
+      (at 19 6)
+      (angle 0)
+      (gparam "LABEL_TEXT" "J")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500112")
+      (at 15 3)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500212")
+      (at 19 3)
+      (angle 0)
+      (gparam "LABEL_TEXT" "K")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500113")
+      (at 15 0)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500213")
+      (at 19 0)
+      (angle 0)
+      (gparam "LABEL_TEXT" "L")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500114")
+      (at 15 -3)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500214")
+      (at 19 -3)
+      (angle 0)
+      (gparam "LABEL_TEXT" "M")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500115")
+      (at 15 -6)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "500215")
+      (at 19 -6)
+      (angle 0)
+      (gparam "LABEL_TEXT" "N")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (gate "AA_TOGGLE"
+      (uuid "500116")
+      (at 15 -9)
+      (angle 180)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "500216")
+      (at 19 -9)
+      (angle 0)
+      (gparam "LABEL_TEXT" "DP")
+      (gparam "TEXT_HEIGHT" "0.7"))
+    (wire
+      (ids "100033")
+      (seg "600000" h
+        (pts -13 12 -9 12)
+        (connect "500100" "OUT_0")
+        (cross -9 "600001"))
+      (seg "600001" v
+        (pts -9 4 -9 12)
+        (cross 12 "600000")
+        (cross 4 "600002"))
+      (seg "600002" h
+        (pts -9 4 -5 4)
+        (connect "500000" "IN_0")
+        (cross -9 "600001")))
+    (wire
+      (ids "100037")
+      (seg "600003" h
+        (pts -13 9 -9.5 9)
+        (connect "500101" "OUT_0")
+        (cross -9.5 "600004"))
+      (seg "600004" v
+        (pts -9.5 3 -9.5 9)
+        (cross 9 "600003")
+        (cross 3 "600005"))
+      (seg "600005" h
+        (pts -9.5 3 -5 3)
+        (connect "500000" "IN_1")
+        (cross -9.5 "600004")))
+    (wire
+      (ids "100041")
+      (seg "600006" h
+        (pts -13 6 -10 6)
+        (connect "500102" "OUT_0")
+        (cross -10 "600007"))
+      (seg "600007" v
+        (pts -10 2 -10 6)
+        (cross 6 "600006")
+        (cross 2 "600008"))
+      (seg "600008" h
+        (pts -10 2 -5 2)
+        (connect "500000" "IN_2")
+        (cross -10 "600007")))
+    (wire
+      (ids "100045")
+      (seg "600009" h
+        (pts -13 3 -10.5 3)
+        (connect "500103" "OUT_0")
+        (cross -10.5 "600010"))
+      (seg "600010" v
+        (pts -10.5 1 -10.5 3)
+        (cross 3 "600009")
+        (cross 1 "600011"))
+      (seg "600011" h
+        (pts -10.5 1 -5 1)
+        (connect "500000" "IN_3")
+        (cross -10.5 "600010")))
+    (wire
+      (ids "100049")
+      (seg "600012" h
+        (pts -13 0 -5 0)
+        (connect "500104" "OUT_0")
+        (connect "500000" "IN_4")))
+    (wire
+      (ids "100051")
+      (seg "600015" h
+        (pts -13 -3 -10.5 -3)
+        (connect "500105" "OUT_0")
+        (cross -10.5 "600016"))
+      (seg "600016" v
+        (pts -10.5 -3 -10.5 -1)
+        (cross -3 "600015")
+        (cross -1 "600017"))
+      (seg "600017" h
+        (pts -10.5 -1 -5 -1)
+        (connect "500000" "IN_5")
+        (cross -10.5 "600016")))
+    (wire
+      (ids "100055")
+      (seg "600018" h
+        (pts -13 -6 -10 -6)
+        (connect "500106" "OUT_0")
+        (cross -10 "600019"))
+      (seg "600019" v
+        (pts -10 -6 -10 -2)
+        (cross -6 "600018")
+        (cross -2 "600020"))
+      (seg "600020" h
+        (pts -10 -2 -5 -2)
+        (connect "500000" "IN_6")
+        (cross -10 "600019")))
+    (wire
+      (ids "100059")
+      (seg "600021" h
+        (pts -13 -9 -9.5 -9)
+        (connect "500107" "OUT_0")
+        (cross -9.5 "600022"))
+      (seg "600022" v
+        (pts -9.5 -9 -9.5 -3)
+        (cross -9 "600021")
+        (cross -3 "600023"))
+      (seg "600023" h
+        (pts -9.5 -3 -5 -3)
+        (connect "500000" "IN_7")
+        (cross -9.5 "600022")))
+    (wire
+      (ids "100063")
+      (seg "600024" h
+        (pts -13 -12 -9 -12)
+        (connect "500108" "OUT_0")
+        (cross -9 "600025"))
+      (seg "600025" v
+        (pts -9 -12 -9 -4)
+        (cross -12 "600024")
+        (cross -4 "600026"))
+      (seg "600026" h
+        (pts -9 -4 -5 -4)
+        (connect "500000" "IN_8")
+        (cross -9 "600025")))
+    (wire
+      (ids "100067")
+      (seg "600027" h
+        (pts 9 12 13 12)
+        (connect "500109" "OUT_0")
+        (cross 9 "600028"))
+      (seg "600028" v
+        (pts 9 4 9 12)
+        (cross 12 "600027")
+        (cross 4 "600029"))
+      (seg "600029" h
+        (pts 5 4 9 4)
+        (connect "500000" "IN_9")
+        (cross 9 "600028")))
+    (wire
+      (ids "100071")
+      (seg "600030" h
+        (pts 9.5 9 13 9)
+        (connect "500110" "OUT_0")
+        (cross 9.5 "600031"))
+      (seg "600031" v
+        (pts 9.5 3 9.5 9)
+        (cross 9 "600030")
+        (cross 3 "600032"))
+      (seg "600032" h
+        (pts 5 3 9.5 3)
+        (connect "500000" "IN_10")
+        (cross 9.5 "600031")))
+    (wire
+      (ids "100075")
+      (seg "600033" h
+        (pts 10 6 13 6)
+        (connect "500111" "OUT_0")
+        (cross 10 "600034"))
+      (seg "600034" v
+        (pts 10 2 10 6)
+        (cross 6 "600033")
+        (cross 2 "600035"))
+      (seg "600035" h
+        (pts 5 2 10 2)
+        (connect "500000" "IN_11")
+        (cross 10 "600034")))
+    (wire
+      (ids "100079")
+      (seg "600036" h
+        (pts 10.5 3 13 3)
+        (connect "500112" "OUT_0")
+        (cross 10.5 "600037"))
+      (seg "600037" v
+        (pts 10.5 1 10.5 3)
+        (cross 3 "600036")
+        (cross 1 "600038"))
+      (seg "600038" h
+        (pts 5 1 10.5 1)
+        (connect "500000" "IN_12")
+        (cross 10.5 "600037")))
+    (wire
+      (ids "100083")
+      (seg "600039" h
+        (pts 5 0 13 0)
+        (connect "500113" "OUT_0")
+        (connect "500000" "IN_13")))
+    (wire
+      (ids "100085")
+      (seg "600042" h
+        (pts 10.5 -3 13 -3)
+        (connect "500114" "OUT_0")
+        (cross 10.5 "600043"))
+      (seg "600043" v
+        (pts 10.5 -3 10.5 -1)
+        (cross -3 "600042")
+        (cross -1 "600044"))
+      (seg "600044" h
+        (pts 5 -1 10.5 -1)
+        (connect "500000" "IN_14")
+        (cross 10.5 "600043")))
+    (wire
+      (ids "100089")
+      (seg "600045" h
+        (pts 10 -6 13 -6)
+        (connect "500115" "OUT_0")
+        (cross 10 "600046"))
+      (seg "600046" v
+        (pts 10 -6 10 -2)
+        (cross -6 "600045")
+        (cross -2 "600047"))
+      (seg "600047" h
+        (pts 5 -2 10 -2)
+        (connect "500000" "IN_15")
+        (cross 10 "600046")))
+    (wire
+      (ids "100093")
+      (seg "600048" h
+        (pts 9.5 -9 13 -9)
+        (connect "500116" "OUT_0")
+        (cross 9.5 "600049"))
+      (seg "600049" v
+        (pts 9.5 -9 9.5 -3)
+        (cross -9 "600048")
+        (cross -3 "600050"))
+      (seg "600050" h
+        (pts 5 -3 9.5 -3)
+        (connect "500000" "IN_16")
+        (cross 9.5 "600049")))))

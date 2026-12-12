@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>CedarLogic official CL NAND icon</title>
+  <desc>The teal C and L form a left-facing NAND gate. The hollow output bubble touches the curve, with its lead extending left.</desc>
+  <defs>
+    <clipPath id="badge-clip"><circle cx="512" cy="512" r="464"/></clipPath>
+    <pattern id="circuit-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#303030" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <circle cx="512" cy="512" r="464" fill="#1e1e1e"/>
+  <rect width="1024" height="1024" fill="url(#circuit-grid)" clip-path="url(#badge-clip)"/>
+  <circle id="badge-ring" cx="512" cy="512" r="464" fill="none" stroke="#ecf1f7" stroke-width="14"/>
+  <g transform="translate(490.4 512) scale(0.80) translate(-512 -512)">
+  <g fill="none" stroke="#ecf1f7">
+    <path d="M60 512H145" stroke-width="32" stroke-linecap="round"/>
+    <circle cx="203" cy="512" r="47" stroke-width="22"/>
+  </g>
+  <path d="M740 230H580a282 282 0 0 0 0 564H740" fill="none" stroke="#00b7bd" stroke-width="74"/>
+  <path d="M743 193H780Q817 193 817 230V794Q817 831 780 831H743Z" fill="#ecf1f7"/>
+  <path d="M780 370H940" fill="none" stroke="#ecf1f7" stroke-width="74" stroke-linecap="round"/>
+  <path d="M743 193H780Q817 193 817 230V613H940a37 37 0 0 1 0 74H743Z" fill="#00b7bd"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+# Windows x64 renderer for Qt, using its dynamic MSVC runtime.
+clang_win = "C:\Program Files\LLVM"
+target_cpu = "x64"
+extra_cflags = ["/MD"]
+
+# libjpeg-turbo (decode + encode) is REQUIRED for the PDF backend: Skia's
+# optional("pdf") is gated on `skia_use_libjpeg_turbo_decode &&
+# skia_use_libjpeg_turbo_encode` (BUILD.gn ~L1216), and compiles the null stub
+# SkDocument_PDF_None.cpp otherwise -- which is why an earlier "codecs off" build
+# linked a SkPDF that returned null. Enable it so PDF is real.
+#
+# PNG and PDF export keep their codecs; unused webp codecs stay disabled.
+skia_use_libjpeg_turbo_decode = true
+skia_use_libjpeg_turbo_encode = true
+skia_use_libwebp_decode = false
+skia_use_libwebp_encode = false

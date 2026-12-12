@@ -1,0 +1,332 @@
+(cedarlogic
+  (version 3)
+  (generator "CedarLogic 4.00 Character ROM - direct segment bus")
+  (page 0
+    (gate "GM_CHARACTER_ROM"
+      (uuid "830000")
+      (at -10 0)
+      (angle 0)
+      (gparam "PIN_LAYOUT" "PINS"))
+    (gate "GL_SEGMENT_DISPLAY_16"
+      (uuid "830001")
+      (at 12 0)
+      (angle 0)
+      (gparam "PIN_LAYOUT" "BUS"))
+    (gate "AA_TOGGLE"
+      (uuid "830010")
+      (at -30 10.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "830100")
+      (at -35 10.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "1")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_TOGGLE"
+      (uuid "830011")
+      (at -30 7.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "830101")
+      (at -35 7.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "2")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_TOGGLE"
+      (uuid "830012")
+      (at -30 4.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "830102")
+      (at -35 4.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "4")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_TOGGLE"
+      (uuid "830013")
+      (at -30 1.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "830103")
+      (at -35 1.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "8")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_TOGGLE"
+      (uuid "830014")
+      (at -30 -1.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "830104")
+      (at -35 -1.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "16")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_TOGGLE"
+      (uuid "830015")
+      (at -30 -4.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "830105")
+      (at -35 -4.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "32")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_TOGGLE"
+      (uuid "830016")
+      (at -30 -7.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "1"))
+    (gate "AA_LABEL"
+      (uuid "830106")
+      (at -35 -7.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "64")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_TOGGLE"
+      (uuid "830017")
+      (at -30 -10.5)
+      (angle 0)
+      (lparam "OUTPUT_NUM" "0"))
+    (gate "AA_LABEL"
+      (uuid "830107")
+      (at -35 -10.5)
+      (angle 0)
+      (gparam "LABEL_TEXT" "128")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "830200")
+      (at -6 18)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Character ROM - direct display bus")
+      (gparam "TEXT_HEIGHT" "1.1"))
+    (gate "AA_LABEL"
+      (uuid "830201")
+      (at -6 15)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Eight address pins / 16-bit SEG bus / separate decimal point")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (gate "AA_LABEL"
+      (uuid "830202")
+      (at -6 -13)
+      (angle 0)
+      (gparam "LABEL_TEXT" "Initial code: 65 = A. Try 66 = B or 46 = decimal point.")
+      (gparam "TEXT_HEIGHT" ".65"))
+    (wire
+      (ids "100224")
+      (seg "98000001" h
+        (pts -28 10.5 -24 10.5)
+        (connect "830010" "OUT_0")
+        (cross -24 "98000002"))
+      (seg "98000002" v
+        (pts -24 -3.25 -24 10.5)
+        (cross 10.5 "98000001")
+        (cross -3.25 "98000003"))
+      (seg "98000003" h
+        (pts -24 -3.25 -16 -3.25)
+        (cross -24 "98000002")
+        (cross -16 "98000004"))
+      (seg "98000004" v
+        (pts -16 -3.5 -16 -3.25)
+        (cross -3.25 "98000003")
+        (cross -3.5 "98000005"))
+      (seg "98000005" h
+        (pts -16 -3.5 -15 -3.5)
+        (connect "830000" "CHAR_0")
+        (cross -16 "98000004")))
+    (wire
+      (ids "100228")
+      (seg "98000021" h
+        (pts -28 7.5 -23.5 7.5)
+        (connect "830011" "OUT_0")
+        (cross -23.5 "98000022"))
+      (seg "98000022" v
+        (pts -23.5 -2.25 -23.5 7.5)
+        (cross 7.5 "98000021")
+        (cross -2.25 "98000023"))
+      (seg "98000023" h
+        (pts -23.5 -2.25 -16 -2.25)
+        (cross -23.5 "98000022")
+        (cross -16 "98000024"))
+      (seg "98000024" v
+        (pts -16 -2.5 -16 -2.25)
+        (cross -2.25 "98000023")
+        (cross -2.5 "98000025"))
+      (seg "98000025" h
+        (pts -16 -2.5 -15 -2.5)
+        (connect "830000" "CHAR_1")
+        (cross -16 "98000024")))
+    (wire
+      (ids "100232")
+      (seg "98000041" h
+        (pts -28 4.5 -23 4.5)
+        (connect "830012" "OUT_0")
+        (cross -23 "98000042"))
+      (seg "98000042" v
+        (pts -23 -1.25 -23 4.5)
+        (cross 4.5 "98000041")
+        (cross -1.25 "98000043"))
+      (seg "98000043" h
+        (pts -23 -1.25 -16 -1.25)
+        (cross -23 "98000042")
+        (cross -16 "98000044"))
+      (seg "98000044" v
+        (pts -16 -1.5 -16 -1.25)
+        (cross -1.25 "98000043")
+        (cross -1.5 "98000045"))
+      (seg "98000045" h
+        (pts -16 -1.5 -15 -1.5)
+        (connect "830000" "CHAR_2")
+        (cross -16 "98000044")))
+    (wire
+      (ids "100236")
+      (seg "98000061" h
+        (pts -28 1.5 -22.5 1.5)
+        (connect "830013" "OUT_0")
+        (cross -22.5 "98000062"))
+      (seg "98000062" v
+        (pts -22.5 -0.25 -22.5 1.5)
+        (cross 1.5 "98000061")
+        (cross -0.25 "98000063"))
+      (seg "98000063" h
+        (pts -22.5 -0.25 -16 -0.25)
+        (cross -22.5 "98000062")
+        (cross -16 "98000064"))
+      (seg "98000064" v
+        (pts -16 -0.5 -16 -0.25)
+        (cross -0.25 "98000063")
+        (cross -0.5 "98000065"))
+      (seg "98000065" h
+        (pts -16 -0.5 -15 -0.5)
+        (connect "830000" "CHAR_3")
+        (cross -16 "98000064")))
+    (wire
+      (ids "100240")
+      (seg "98000081" h
+        (pts -28 -1.5 -22 -1.5)
+        (connect "830014" "OUT_0")
+        (cross -22 "98000082"))
+      (seg "98000082" v
+        (pts -22 -1.5 -22 0.75)
+        (cross -1.5 "98000081")
+        (cross 0.75 "98000083"))
+      (seg "98000083" h
+        (pts -22 0.75 -16 0.75)
+        (cross -22 "98000082")
+        (cross -16 "98000084"))
+      (seg "98000084" v
+        (pts -16 0.5 -16 0.75)
+        (cross 0.75 "98000083")
+        (cross 0.5 "98000085"))
+      (seg "98000085" h
+        (pts -16 0.5 -15 0.5)
+        (connect "830000" "CHAR_4")
+        (cross -16 "98000084")))
+    (wire
+      (ids "100244")
+      (seg "98000101" h
+        (pts -28 -4.5 -21.5 -4.5)
+        (connect "830015" "OUT_0")
+        (cross -21.5 "98000102"))
+      (seg "98000102" v
+        (pts -21.5 -4.5 -21.5 1.75)
+        (cross -4.5 "98000101")
+        (cross 1.75 "98000103"))
+      (seg "98000103" h
+        (pts -21.5 1.75 -16 1.75)
+        (cross -21.5 "98000102")
+        (cross -16 "98000104"))
+      (seg "98000104" v
+        (pts -16 1.5 -16 1.75)
+        (cross 1.75 "98000103")
+        (cross 1.5 "98000105"))
+      (seg "98000105" h
+        (pts -16 1.5 -15 1.5)
+        (connect "830000" "CHAR_5")
+        (cross -16 "98000104")))
+    (wire
+      (ids "100248")
+      (seg "98000121" h
+        (pts -28 -7.5 -21 -7.5)
+        (connect "830016" "OUT_0")
+        (cross -21 "98000122"))
+      (seg "98000122" v
+        (pts -21 -7.5 -21 2.75)
+        (cross -7.5 "98000121")
+        (cross 2.75 "98000123"))
+      (seg "98000123" h
+        (pts -21 2.75 -16 2.75)
+        (cross -21 "98000122")
+        (cross -16 "98000124"))
+      (seg "98000124" v
+        (pts -16 2.5 -16 2.75)
+        (cross 2.75 "98000123")
+        (cross 2.5 "98000125"))
+      (seg "98000125" h
+        (pts -16 2.5 -15 2.5)
+        (connect "830000" "CHAR_6")
+        (cross -16 "98000124")))
+    (wire
+      (ids "100252")
+      (seg "98000141" h
+        (pts -28 -10.5 -20.5 -10.5)
+        (connect "830017" "OUT_0")
+        (cross -20.5 "98000142"))
+      (seg "98000142" v
+        (pts -20.5 -10.5 -20.5 3.75)
+        (cross -10.5 "98000141")
+        (cross 3.75 "98000143"))
+      (seg "98000143" h
+        (pts -20.5 3.75 -16 3.75)
+        (cross -20.5 "98000142")
+        (cross -16 "98000144"))
+      (seg "98000144" v
+        (pts -16 3.5 -16 3.75)
+        (cross 3.75 "98000143")
+        (cross 3.5 "98000145"))
+      (seg "98000145" h
+        (pts -16 3.5 -15 3.5)
+        (connect "830000" "CHAR_7")
+        (cross -16 "98000144")))
+    (wire
+      (ids "100256" "100257" "100258" "100259" "100260" "100261" "100262" "100263" "100264" "100265" "100266" "100267" "100268" "100269" "100270" "100271")
+      (seg "100272" v
+        (pts 1 0 1 1)
+        (cross 0 "100273")
+        (cross 1 "100274"))
+      (seg "100273" h
+        (pts 1 0 7 0)
+        (connect "830001" "IN")
+        (cross 1 "100272"))
+      (seg "100274" h
+        (pts -5 1 1 1)
+        (connect "830000" "SEG")
+        (cross 1 "100272")))
+    (wire
+      (ids "100275")
+      (seg "98000181" h
+        (pts -5 -1 -3 -1)
+        (connect "830000" "DP")
+        (cross -3 "98000182"))
+      (seg "98000182" v
+        (pts -3 -8 -3 -1)
+        (cross -1 "98000181")
+        (cross -8 "98000183"))
+      (seg "98000183" h
+        (pts -3 -8 20 -8)
+        (cross -3 "98000182")
+        (cross 20 "98000184"))
+      (seg "98000184" v
+        (pts 20 -8 20 -3)
+        (cross -8 "98000183")
+        (cross -3 "98000185"))
+      (seg "98000185" h
+        (pts 17 -3 20 -3)
+        (connect "830001" "IN_16")
+        (cross 20 "98000184")))))
