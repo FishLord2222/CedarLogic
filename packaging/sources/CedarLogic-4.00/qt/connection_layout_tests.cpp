@@ -173,7 +173,29 @@ void testChipBuses(Appearance& theme){
  std::cerr<<"Chip buses: adder 9+6=15, comparator 9>6, ROM and bidirectional RAM address 9=11, saved connections and guard passed\n";
 }
 
+void testLegacyComparatorConversion(Appearance& theme){
+ Editor e(&theme);e.edit("Old preview comparator",[](auto& file){auto& page=file.pages[0];page.gates={
+  {"960000","BE_COMPARATOR_4BIT",{0,0},0,{{"PIN_LAYOUT","BUS",true}}},
+  {"960001","BV_4x1_BUS_END",{-18,12},0,{}},{"960002","GA_LED",{-16,0},0,{}}};page.wires.clear();});
+ auto connect=[&](QPointF a,QPointF b){auto x=e.pinAt(a,.01),y=e.pinAt(b,.01);check(!x.isEmpty()&&!y.isEmpty(),"Legacy comparator test pin missing");e.connectPins(x,y);};
+ connect({-8,0},{-17,0});const auto side=e.document().pages[0].wires;
+ connect({-16,12},{-3.5,4});check(e.document().pages[0].wires.size()==2,"Legacy comparator bus did not connect");
+ check(e.selectEditableAt({0,0}),"Old comparator has no conversion options");
+ auto fields=e.parameterFields();check(fields.size()==1 && fields[0].toMap()["key"]=="gui:PIN_LAYOUT","Old comparator conversion option missing");
+ auto connected=e.document();check(!e.applyParameters({{"gui:PIN_LAYOUT","PINS"}}),"Conversion discarded a connected bus");
+ check(e.document()==connected,"Blocked conversion altered the circuit");
+ auto data=e.pinAt({-3.5,4},.01);check(e.disconnectPin(data),"Could not disconnect the old comparator bus");
+ check(e.selectEditableAt({0,0}) && e.applyParameters({{"gui:PIN_LAYOUT","PINS"}}),"Old comparator could not convert to individual pins");
+ check(gatePinLayout(e.document().pages[0].gates[0])=="PINS" && e.document().pages[0].wires==side,"Conversion changed a side connection");
+ auto individual=makeGate(e.document().pages[0].gates[0]);check(individual->getHotspotList().count("IN_0") && individual->getHotspotList().count("IN_B_3") && !individual->getHotspotList().count("IN"),"Converted comparator has the wrong pins");
+ e.undo();check(gatePinLayout(e.document().pages[0].gates[0])=="BUS" && e.document().pages[0].wires==side,"Conversion undo changed side wires");
+ e.redo();check(gatePinLayout(e.document().pages[0].gates[0])=="PINS" && e.document().pages[0].wires==side,"Conversion redo changed side wires");
+ check(e.selectAt({0,0})&&!e.applyParameters({{"gui:PIN_LAYOUT","BUS"}}),"Converted comparator can switch back to bus mode");
+ auto saved=e.document();check(cl::readCircuitFile(cl::writeCircuitFile(saved))==saved,"Converted comparator did not survive serialization");
+}
+
 void testComparatorSideConnections(Appearance& theme){
+ testLegacyComparatorConversion(theme);
  Editor e(&theme);e.setRunning(false);
  e.edit("Comparator side wires",[](auto& file){file.pages.resize(1);auto& p=file.pages[0];p.gates.clear();p.wires.clear();p.gates.push_back({"940000","BE_COMPARATOR_4BIT",{0,0},0,{}});
   for(int i=0;i<3;++i){p.gates.push_back({std::to_string(940010+i),"AA_TOGGLE",{16.0,6.0-i*6.0},0,{{"OUTPUT_NUM",i==1?"1":"0",false}}});p.gates.push_back({std::to_string(940020+i),"GA_LED",{-16.0,6.0-i*6.0},0,{}});}

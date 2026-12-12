@@ -668,6 +668,7 @@ bool Editor::selectEditableAt(QPointF point) {
     const auto &definition = gateLibrary().libraries.at(model->getLibraryName()).at(it->libName);
     if (definition.dlgParams.empty() && definition.guiType!="SEGMENT_DISPLAY" && definition.guiType!="CHARACTER_ROM" &&
         (definition.logicType != "DECODER" || definition.guiType == "CHIP_DECODER_3x8") &&
+        !(definition.logicType=="COMPARE" && gatePinLayout(*it)=="BUS") &&
         !dynamic_cast<guiGateRAM *>(model.get())) return false;
     selected = {QString::fromStdString(it->uuid)};
     selectedWires.clear();
@@ -1374,6 +1375,13 @@ QVariantList Editor::parameterFields() const {
       auto &model = gates.at(ids.gates.at(g.uuid));
       const auto &def =
           gateLibrary().libraries.at(model->getLibraryName()).at(g.libName);
+      // Only old preview comparators get this one-way migration. New
+      // comparators always use individual pins and expose no bus option.
+      if(def.logicType=="COMPARE" && gatePinLayout(g)=="BUS") {
+        result<<QVariantMap{{"key","gui:PIN_LAYOUT"},{"label","Legacy comparator connections"},{"type","CHOICE"},
+          {"value","BUS"},{"choices",QStringList{"BUS","PINS"}},
+          {"labels",QStringList{"Keep existing bus","Use individual pins"}}};
+      }
       if(g.libName=="GL_SEGMENT_DISPLAY_16" || g.libName=="GK_SEGMENT_DISPLAY_7") {
         result<<QVariantMap{{"key","gui:PIN_LAYOUT"},{"label","Segment connections"},{"type","CHOICE"},
           {"value",QString::fromStdString(gatePinLayout(g))},{"choices",QStringList{"PINS","BUS"}},
@@ -1444,8 +1452,11 @@ bool Editor::applyParameters(const QVariantMap &values) {
   try {
     if(values.contains("gui:PIN_LAYOUT"))for(const auto& key:selected) {
       for(const auto& g:file.pages[pageIndex].gates) if(QString::fromStdString(g.uuid)==key &&
-          g.libName!="GK_SEGMENT_DISPLAY_7" && g.libName!="GL_SEGMENT_DISPLAY_16")
-        throw std::runtime_error("This component uses individual pins. Connect buses using a bus end.");
+          g.libName!="GK_SEGMENT_DISPLAY_7" && g.libName!="GL_SEGMENT_DISPLAY_16") {
+        const auto& def=gateLibrary().libraries.at(gateLibrary().gateNameToLibrary.at(g.libName)).at(g.libName);
+        const bool oldComparator=def.logicType=="COMPARE" && gatePinLayout(g)=="BUS";
+        if(!oldComparator)throw std::runtime_error("This component uses individual pins. Connect buses using a bus end.");
+      }
       auto error=pinLayoutChangeError(key,values["gui:PIN_LAYOUT"].toString());
       if(!error.isEmpty())throw std::runtime_error(error.toStdString());
     }

@@ -3,6 +3,9 @@
 // Edit these entries when preparing a release. Newest version goes first.
 static const char* const CEDARLOGIC_CHANGELOG =
 R"CHANGELOG(CedarLogic 4.00
+
+Comparator hotfix: convert older preview comparators to individual pins
+without disconnecting comparison or cascade wires.
 This is the biggests updates to CedarLogic I've done and 
 will be for a long time.
 

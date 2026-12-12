@@ -1,5 +1,12 @@
 # CedarLogic 4.00 🎉
 
+## 🔧 Comparator hotfix
+
+Comparators saved in an earlier 4.00 preview can now be converted to individual pins from their options. Disconnect any A/B data bus first; comparison and cascade side wires can stay connected. The conversion supports undo and redo. New comparators continue to use individual pins.
+
+Updated builds: RPM **4.00-2** and Windows **4.0.0.21**, along with the refreshed AppImage and source archive.
+The attached source archive contains the hotfix; the v4.00 tag records the original release.
+
 This is the biggest update I’ve made to CedarLogic, and it will be my last major update for a while. I hope you enjoy it!
 
 ## 🎨 Custom themes

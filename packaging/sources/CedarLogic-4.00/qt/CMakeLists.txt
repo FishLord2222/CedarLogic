@@ -50,7 +50,7 @@ if(WIN32)
     target_sources(CedarLogic PRIVATE WindowsUpdater.cpp WindowsUpdater.h WindowsUpdateKey.h)
     target_include_directories(CedarLogic PRIVATE "${WINSPARKLE_INCLUDE_DIR}")
     target_link_libraries(CedarLogic PRIVATE "${WINSPARKLE_LIBRARY}")
-    set(CEDAR_WINDOWS_BUILD_REVISION 20)
+    set(CEDAR_WINDOWS_BUILD_REVISION 21)
     set(CEDAR_WINDOWS_BUILD_VERSION "${PROJECT_VERSION}.${CEDAR_WINDOWS_BUILD_REVISION}")
     target_compile_definitions(CedarLogic PRIVATE CEDAR_WINDOWS_BUILD_VERSION="${CEDAR_WINDOWS_BUILD_VERSION}")
     add_custom_command(TARGET CedarLogic POST_BUILD

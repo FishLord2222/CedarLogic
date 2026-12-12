@@ -23,10 +23,10 @@ InstallDir "$LOCALAPPDATA\Programs\CedarLogic"
 InstallDirRegKey HKCU "${APPKEY}" "InstallDir"
 RequestExecutionLevel user
 SetCompressor /SOLID lzma
-VIProductVersion "4.0.0.20"
+VIProductVersion "4.0.0.21"
 VIAddVersionKey /LANG=1033 "ProductName" "CedarLogic"
 VIAddVersionKey /LANG=1033 "ProductVersion" "4.00"
-VIAddVersionKey /LANG=1033 "FileVersion" "4.0.0.20"
+VIAddVersionKey /LANG=1033 "FileVersion" "4.0.0.21"
 VIAddVersionKey /LANG=1033 "FileDescription" "CedarLogic 4.00 Setup"
 VIAddVersionKey /LANG=1033 "LegalCopyright" "Cedarville University and CedarLogic contributors"
 !define MUI_ICON "${SOURCE}/res/icon.ico"
