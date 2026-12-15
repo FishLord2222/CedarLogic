@@ -1,10 +1,14 @@
 # CedarLogic 4.00 🎉
 
+## 🐧 Linux compatibility update
+
+The RPM and AppImage now support systems with glibc 2.41 or newer, including the reported Nobara setup. The compatibility build was also tested on Fedora. The RPM revision is **4.00-3**.
+
 ## 🔧 Comparator hotfix
 
 Comparators saved in an earlier 4.00 preview can now be converted to individual pins from their options. Disconnect any A/B data bus first; comparison and cascade side wires can stay connected. The conversion supports undo and redo. New comparators continue to use individual pins.
 
-Updated builds: RPM **4.00-2** and Windows **4.0.0.21**, along with the refreshed AppImage and source archive.
+The comparator hotfix shipped with RPM **4.00-2** and Windows **4.0.0.21**. The Linux compatibility update above supersedes that RPM and AppImage.
 The attached source archive contains the hotfix; the v4.00 tag records the original release.
 
 This is the biggest update I’ve made to CedarLogic, and it will be my last major update for a while. I hope you enjoy it!
@@ -43,7 +47,7 @@ This is the biggest update I’ve made to CedarLogic, and it will be my last maj
 
 ## 📦 Downloads
 
-- **Fedora / Linux:** Install the RPM or run the AppImage. The Linux builds require glibc 2.44 or newer.
+- **Fedora / Linux:** Install the RPM or run the AppImage. The Linux builds require glibc 2.41 or newer.
 - **Windows:** Run the Windows setup executable.
 - **Source:** Download the maintained source archive.
 
